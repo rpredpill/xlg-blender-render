@@ -2,7 +2,7 @@
   "strategy": "Nani",
   "version": "4.0",
   "ready": true,
-  "generatedAt": "2026-12-10T09:51:29.829521+00:00",
+  "generatedAt": "2026-12-11T11:00:01.732117+00:00",
   "universe": "Nikkei 100 ∪ Nasdaq-100",
   "holdings": 203,
   "allocationMonth": "2026-12",
@@ -65,10 +65,10 @@
       },
       {
         "code": "6501",
-        "floatShares": 4367650950.0,
+        "floatShares": 4367473203.0,
         "price": 5094.0,
         "topixWeight": 0.022789999999999998,
-        "impliedTopixFloatCapJPY": 976253354071961.5
+        "impliedTopixFloatCapJPY": 976213624224747.8
       },
       {
         "code": "6861",
@@ -255,7 +255,7 @@
     "sourceCoverageCount": 328,
     "fxJPYperUSD": 159.56100463867188,
     "countryWeightJP": 0.5,
-    "countryWeightUS": 0.49999999999999994,
+    "countryWeightUS": 0.5,
     "nikkei100CutoffFloatCapUSD": 12265518593.458279,
     "nikkei100Members": [
       "8306.T",
@@ -361,7 +361,7 @@
     ],
     "priceRetries": [],
     "ndxSourceCount": 103,
-    "ndxSourceAsOf": "2026-12-10"
+    "ndxSourceAsOf": "2026-12-11"
   },
   "weightSum": 1.0,
   "maxWeight": 0.06631218844413118,
@@ -3213,8 +3213,8 @@
   "currentMonthMTD": {
     "ready": true,
     "month": "2026-12",
-    "asOfDate": "2026-12-10",
-    "portfolioReturn": -0.01305542577139518,
+    "asOfDate": "2026-12-11",
+    "portfolioReturn": -0.04360166502506746,
     "coverageRatio": 0.9994247964352422,
     "missingReturnWeight": 0.0005752035647578202,
     "rows": [
@@ -3222,1254 +3222,1254 @@
         "ticker": "AAPL",
         "country": "US",
         "weight": 0.06631218844413118,
-        "monthlyReturn": 0.003646824168524354,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.027237237028355232,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "MSFT",
         "country": "US",
         "weight": 0.0464612597502725,
-        "monthlyReturn": -0.05453226060336214,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.08816845501905479,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "NVDA",
         "country": "US",
         "weight": 0.04538508776867661,
-        "monthlyReturn": -0.15287637503747042,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.1991167936893583,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "GOOGL",
         "country": "US",
         "weight": 0.041420499056101324,
-        "monthlyReturn": -0.04243978159888251,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.07822881417022753,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "GOOG",
         "country": "US",
         "weight": 0.040946440058562905,
-        "monthlyReturn": -0.044426391513464725,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.07958425653280832,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "AMZN",
         "country": "US",
         "weight": 0.0325546968046099,
-        "monthlyReturn": 0.013178563670119381,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.016955144021781,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "8306.T",
         "country": "JP",
         "weight": 0.026115809230287973,
-        "monthlyReturn": -0.020006155740227793,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.05847953216374269,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "SPCX",
         "country": "US",
         "weight": 0.023323330468078978,
-        "monthlyReturn": -0.008764376777657179,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.0001437088570366285,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "7203.T",
         "country": "JP",
         "weight": 0.02167704238709528,
-        "monthlyReturn": -0.004427390791027164,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.00678866587957494,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "AVGO",
         "country": "US",
         "weight": 0.019661246809058827,
-        "monthlyReturn": -0.04853993616557306,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.029623186713863325,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "6758.T",
         "country": "JP",
         "weight": 0.019327480855458108,
-        "monthlyReturn": -0.06238615664845171,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.0685336976320583,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6501.T",
         "country": "JP",
         "weight": 0.018147116119918708,
-        "monthlyReturn": 0.012307692307692353,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.03963800904977377,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "META",
         "country": "US",
         "weight": 0.01790857484853777,
-        "monthlyReturn": 0.027325089518553503,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.0244380403347213,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "6098.T",
         "country": "JP",
         "weight": 0.017154816655886848,
-        "monthlyReturn": 0.018688901667625046,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.07533064979873494,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8316.T",
         "country": "JP",
         "weight": 0.017079709963168016,
-        "monthlyReturn": -0.01578608247422686,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.05911726804123707,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "TSLA",
         "country": "US",
         "weight": 0.014658378333151114,
-        "monthlyReturn": -0.16452426328265257,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.16727709128141832,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "8411.T",
         "country": "JP",
         "weight": 0.01405240476406552,
-        "monthlyReturn": -0.035718746097164966,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.08242787560884224,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8058.T",
         "country": "JP",
         "weight": 0.012357739486122897,
-        "monthlyReturn": 0.0005682894487593071,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.024625876112900125,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6857.T",
         "country": "JP",
         "weight": 0.011982776066998454,
-        "monthlyReturn": -0.045406360424028236,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.09893992932862195,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8035.T",
         "country": "JP",
         "weight": 0.011858244565415912,
-        "monthlyReturn": -0.08879300556375613,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.12660383785625073,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8766.T",
         "country": "JP",
         "weight": 0.011711764395806588,
-        "monthlyReturn": 0.0018643653998939858,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.010847499006885641,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6861.T",
         "country": "JP",
         "weight": 0.010688253970617262,
-        "monthlyReturn": 0.013531353135313617,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.02970297029702973,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8001.T",
         "country": "JP",
         "weight": 0.010686600105433434,
-        "monthlyReturn": -0.00644606789858182,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.03545337344220023,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "MU",
         "country": "US",
         "weight": 0.00998770037420639,
-        "monthlyReturn": 0.04451793329262488,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.003095059764990804,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "8031.T",
         "country": "JP",
         "weight": 0.00923339391635848,
-        "monthlyReturn": -0.020575267688431653,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.045139617887885786,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "AMD",
         "country": "US",
         "weight": 0.00891294503437772,
-        "monthlyReturn": -0.002551416074157653,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.07180442610205706,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "4502.T",
         "country": "JP",
         "weight": 0.008359003277643882,
-        "monthlyReturn": 0.005160390516039115,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.009483960948396097,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9983.T",
         "country": "JP",
         "weight": 0.007846896686259625,
-        "monthlyReturn": -0.05346769413159458,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.10764671013633664,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "7974.T",
         "country": "JP",
         "weight": 0.007839331928170481,
-        "monthlyReturn": 0.015726802965625675,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.015614468658728398,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9984.T",
         "country": "JP",
         "weight": 0.007687212660426441,
-        "monthlyReturn": 0.09673326990168096,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.05233111322549955,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "WMT",
         "country": "US",
         "weight": 0.0072856956804374685,
-        "monthlyReturn": -0.023896035853611886,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.03626939061603929,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "7011.T",
         "country": "JP",
         "weight": 0.006920773929406831,
-        "monthlyReturn": 0.0681739130434782,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.049391304347826015,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6503.T",
         "country": "JP",
         "weight": 0.006898787106481979,
-        "monthlyReturn": 0.0018556701030927325,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.023711340206185594,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4063.T",
         "country": "JP",
         "weight": 0.0068724715588467985,
-        "monthlyReturn": -0.04904405652535326,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.09127182044887783,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "ASML",
         "country": "US",
         "weight": 0.006519026460066386,
-        "monthlyReturn": -0.013026587644701548,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.059938793681923674,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "COST",
         "country": "US",
         "weight": 0.006288239977294852,
-        "monthlyReturn": 0.005346350534634947,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.00853561479399112,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "6981.T",
         "country": "JP",
         "weight": 0.00613514066161863,
-        "monthlyReturn": -0.005656934306569328,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.06879562043795617,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9432.T",
         "country": "JP",
         "weight": 0.006024544883061027,
-        "monthlyReturn": 0.04542732041896813,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.050209167622583095,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "7741.T",
         "country": "JP",
         "weight": 0.0059352471860163744,
-        "monthlyReturn": 0.015711079371556913,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.004896959804121526,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8053.T",
         "country": "JP",
         "weight": 0.005705233873610391,
-        "monthlyReturn": -0.010641532380662788,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.04226208574034662,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8002.T",
         "country": "JP",
         "weight": 0.005364222018218718,
-        "monthlyReturn": -0.018580375782880965,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.04154488517745303,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9433.T",
         "country": "JP",
         "weight": 0.005334967004053287,
-        "monthlyReturn": 0.03860294117647056,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.052022058823529393,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8725.T",
         "country": "JP",
         "weight": 0.005109833445748829,
-        "monthlyReturn": 0.003722315280104249,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.028475711892797295,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6752.T",
         "country": "JP",
         "weight": 0.004999165929988224,
-        "monthlyReturn": -0.008524590163934476,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.04508196721311475,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "CSCO",
         "country": "US",
         "weight": 0.0049809808293311995,
-        "monthlyReturn": 0.21493351763605628,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.1696896849030778,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "285A.T",
         "country": "JP",
         "weight": 0.004919333525898292,
-        "monthlyReturn": 0.00031502677727601736,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.08117189961146698,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9434.T",
         "country": "JP",
         "weight": 0.004875695159820723,
-        "monthlyReturn": 0.04632033310927364,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.05887448529660433,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "7267.T",
         "country": "JP",
         "weight": 0.004784355031088239,
-        "monthlyReturn": 0.005511160099200829,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.007991182143841313,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "2914.T",
         "country": "JP",
         "weight": 0.004668242551844693,
-        "monthlyReturn": 0.014999999999999902,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.01416666666666666,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8591.T",
         "country": "JP",
         "weight": 0.004667292311388009,
-        "monthlyReturn": -0.06875543951261964,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.0967798085291558,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8630.T",
         "country": "JP",
         "weight": 0.004573177022904726,
-        "monthlyReturn": 0.02378271882915839,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.003095975232198178,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "PLTR",
         "country": "US",
         "weight": 0.004558394801622824,
-        "monthlyReturn": 0.1034906735413732,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.05932991272176702,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "6702.T",
         "country": "JP",
         "weight": 0.00452289203853417,
-        "monthlyReturn": 0.11398678414096919,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.08893171806167399,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8750.T",
         "country": "JP",
         "weight": 0.004522514271510068,
-        "monthlyReturn": -0.02525115395058375,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.05891935921802882,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6701.T",
         "country": "JP",
         "weight": 0.004428462884086038,
-        "monthlyReturn": 0.14279835390946505,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.10432098765432096,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6367.T",
         "country": "JP",
         "weight": 0.004350460628964837,
-        "monthlyReturn": 0.01823192707229171,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.012295950816196721,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "PANW",
         "country": "US",
         "weight": 0.0041901091415765465,
-        "monthlyReturn": 0.1556811970602674,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.11321808200970707,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "4578.T",
         "country": "JP",
         "weight": 0.004037340399482842,
-        "monthlyReturn": 0.0218921032056294,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.024237685691946842,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6301.T",
         "country": "JP",
         "weight": 0.0037434725029703237,
-        "monthlyReturn": 0.020237497909349367,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.021910018397725328,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4503.T",
         "country": "JP",
         "weight": 0.0035478484988545806,
-        "monthlyReturn": -0.016089965397923844,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.034775086505190345,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "INTC",
         "country": "US",
         "weight": 0.003494003800530181,
-        "monthlyReturn": -0.04115296904139942,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.11229592847487169,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "6723.T",
         "country": "JP",
         "weight": 0.0034033652637915344,
-        "monthlyReturn": -0.005119765953556454,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.0349241177546169,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6954.T",
         "country": "JP",
         "weight": 0.00338833571438105,
-        "monthlyReturn": 0.016067882289221957,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.020400794367214314,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "AMAT",
         "country": "US",
         "weight": 0.0033692888814812532,
-        "monthlyReturn": -0.039059044220394745,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.12478264221602064,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "4568.T",
         "country": "JP",
         "weight": 0.0033477844725453066,
-        "monthlyReturn": 0.07716984494742474,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.04081268936018545,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "TXN",
         "country": "US",
         "weight": 0.003327851181728075,
-        "monthlyReturn": -0.020922288238624298,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.07161045120962917,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "8308.T",
         "country": "JP",
         "weight": 0.0032716533905773762,
-        "monthlyReturn": -0.042220113851992425,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.09558823529411764,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "NFLX",
         "country": "US",
         "weight": 0.0032677025606044894,
-        "monthlyReturn": -0.018021007082562823,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.017201822105370357,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "AMGN",
         "country": "US",
         "weight": 0.0032466186112437125,
-        "monthlyReturn": 0.03225812566658748,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.010302934984992795,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "8309.T",
         "country": "JP",
         "weight": 0.0032196017571319486,
-        "monthlyReturn": 0.005272407732864748,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.05008787346221444,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4901.T",
         "country": "JP",
         "weight": 0.0031875170635133586,
-        "monthlyReturn": 0.04555141182738409,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.021044219499200878,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "LRCX",
         "country": "US",
         "weight": 0.003171782221725803,
-        "monthlyReturn": -0.05111464676556843,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.1196628829963029,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "LIN",
         "country": "US",
         "weight": 0.003139108909788666,
-        "monthlyReturn": -0.014017534466598258,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.03673482093143765,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "8802.T",
         "country": "JP",
         "weight": 0.0030868296605208135,
-        "monthlyReturn": 0.006220452848967328,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.0004976362279174307,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8604.T",
         "country": "JP",
         "weight": 0.0030866067651276244,
-        "monthlyReturn": -0.0569023569023569,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.0888888888888889,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "CRWD",
         "country": "US",
         "weight": 0.003036688427708674,
-        "monthlyReturn": 0.07047578384033537,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.019204925244197035,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "6178.T",
         "country": "JP",
         "weight": 0.0029673463098343535,
-        "monthlyReturn": -0.036860633671567666,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.08386829571339827,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4519.T",
         "country": "JP",
         "weight": 0.002964182878358664,
-        "monthlyReturn": 0.011709601873536313,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.006199200991872211,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "5108.T",
         "country": "JP",
         "weight": 0.0029614809490554166,
-        "monthlyReturn": 0.026162111656155007,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.005606166783461708,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4661.T",
         "country": "JP",
         "weight": 0.002934982149866933,
-        "monthlyReturn": 0.012432432432432527,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.012702702702702684,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "7751.T",
         "country": "JP",
         "weight": 0.002905098841860214,
-        "monthlyReturn": 0.019746121297602226,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.010880515817046188,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "5802.T",
         "country": "JP",
         "weight": 0.0028937387656284073,
-        "monthlyReturn": 0.027758738862234456,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.024674434544208368,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6146.T",
         "country": "JP",
         "weight": 0.002841010604530637,
-        "monthlyReturn": -0.008601676224084698,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.044772827525363934,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9020.T",
         "country": "JP",
         "weight": 0.0028063353077509186,
-        "monthlyReturn": 0.03310059477631233,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.041117145073700456,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "GILD",
         "country": "US",
         "weight": 0.0027978006816328695,
-        "monthlyReturn": -0.01797263619130296,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.030450501515529305,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "6762.T",
         "country": "JP",
         "weight": 0.002780500114272099,
-        "monthlyReturn": -0.011964107676969093,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.05583250249252247,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8801.T",
         "country": "JP",
         "weight": 0.0027680073981063225,
-        "monthlyReturn": 0.03206412825651306,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.035404141616566465,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "3382.T",
         "country": "JP",
         "weight": 0.002681332363263523,
-        "monthlyReturn": 0.019027968821641483,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.009628610729023324,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "2802.T",
         "country": "JP",
         "weight": 0.0026207088395306427,
-        "monthlyReturn": 0.01039501039501034,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.04042504042504047,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "7269.T",
         "country": "JP",
         "weight": 0.002580496001185741,
-        "monthlyReturn": -0.03209156193895868,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.03478456014362652,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "5401.T",
         "country": "JP",
         "weight": 0.0025476492962914305,
-        "monthlyReturn": -0.020472423468817058,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.040801717967072326,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8015.T",
         "country": "JP",
         "weight": 0.0025462172855139063,
-        "monthlyReturn": -0.0008000000000000229,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.02303999999999995,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4452.T",
         "country": "JP",
         "weight": 0.0025216694725513473,
-        "monthlyReturn": 0.04712301587301582,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.02951388888888884,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "7832.T",
         "country": "JP",
         "weight": 0.0025160259480012143,
-        "monthlyReturn": 0.006479183898538743,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.022883926109732555,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "PEP",
         "country": "US",
         "weight": 0.0025065803535444,
-        "monthlyReturn": -0.02727144772169221,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.043595327151638386,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "5803.T",
         "country": "JP",
         "weight": 0.0024768135156926054,
-        "monthlyReturn": -0.016663238016868975,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.05904134951656037,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "KLAC",
         "country": "US",
         "weight": 0.002446440783857481,
-        "monthlyReturn": -0.04253893723009328,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.09154551352622808,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "6273.T",
         "country": "JP",
         "weight": 0.0024294717750293006,
-        "monthlyReturn": 0.03945421666940652,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.006575702778234382,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "5020.T",
         "country": "JP",
         "weight": 0.002402044436626177,
-        "monthlyReturn": -0.023472278429785498,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.0586806960744638,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "QCOM",
         "country": "US",
         "weight": 0.002340685775005289,
-        "monthlyReturn": -0.059204630300840555,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.11186389009312969,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "9022.T",
         "country": "JP",
         "weight": 0.00230799200757632,
-        "monthlyReturn": 0.013416608836456234,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.013185287994448291,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4543.T",
         "country": "JP",
         "weight": 0.0022089056327190956,
-        "monthlyReturn": -0.01310303752233477,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.021441334127456857,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6902.T",
         "country": "JP",
         "weight": 0.00220661032156293,
-        "monthlyReturn": 0.012045105074320883,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.01025115325474113,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "ADI",
         "country": "US",
         "weight": 0.0021805815946707332,
-        "monthlyReturn": -0.027772701071453576,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.07735343614635881,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "SHOP",
         "country": "US",
         "weight": 0.0021236342748816917,
-        "monthlyReturn": 0.11635992654289606,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.05926671803047756,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "1605.T",
         "country": "JP",
         "weight": 0.0020725409180206047,
-        "monthlyReturn": 0.006142146826557449,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.016086575021936222,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6971.T",
         "country": "JP",
         "weight": 0.001969310221238536,
-        "monthlyReturn": 0.0025857610756765403,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.03102913290811926,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "7013.T",
         "country": "JP",
         "weight": 0.0019537672128212575,
-        "monthlyReturn": 0.06869009584664543,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.06529552715654963,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8267.T",
         "country": "JP",
         "weight": 0.0019161828573702074,
-        "monthlyReturn": -0.04704875962360988,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.020530367835757013,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "ISRG",
         "country": "US",
         "weight": 0.0019093862677517347,
-        "monthlyReturn": -0.035685882756441245,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.07539139917784399,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "6920.T",
         "country": "JP",
         "weight": 0.0019088198060450048,
-        "monthlyReturn": 0.04830508474576267,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.027118644067796627,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9735.T",
         "country": "JP",
         "weight": 0.00188051338656874,
-        "monthlyReturn": 0.05107816711590307,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.0362533692722371,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9101.T",
         "country": "JP",
         "weight": 0.0018602803732059945,
-        "monthlyReturn": 0.01194514083468512,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.022415572924347482,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9503.T",
         "country": "JP",
         "weight": 0.0018587114955253747,
-        "monthlyReturn": -0.004291044776119413,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.016604477611940283,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4307.T",
         "country": "JP",
         "weight": 0.0018173234145246984,
-        "monthlyReturn": 0.10478158205430943,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.06124557260920893,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "1925.T",
         "country": "JP",
         "weight": 0.0017762948804873108,
-        "monthlyReturn": -0.0012953367875647714,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.0006476683937823857,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8601.T",
         "country": "JP",
         "weight": 0.001740918877069937,
-        "monthlyReturn": -0.03276836158192087,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.07909604519774016,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9766.T",
         "country": "JP",
         "weight": 0.001725696724916938,
-        "monthlyReturn": 0.05053449951409128,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.030774214447683912,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4507.T",
         "country": "JP",
         "weight": 0.001718473720434895,
-        "monthlyReturn": 0.015060240963855387,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.0072289156626506035,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "2503.T",
         "country": "JP",
         "weight": 0.0017158883857452821,
-        "monthlyReturn": 0.03436988543371533,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.025531914893617058,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "4062.T",
         "country": "JP",
         "weight": 0.0016920962174238898,
-        "monthlyReturn": 0.030526315789473735,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.05631578947368421,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "VRTX",
         "country": "US",
         "weight": 0.0016785834188342466,
-        "monthlyReturn": 0.05062137344508488,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.018601974931735432,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "2502.T",
         "country": "JP",
         "weight": 0.0016764668314214754,
-        "monthlyReturn": 0.049755536381938414,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.04889272361230956,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6326.T",
         "country": "JP",
         "weight": 0.0016661724080942256,
-        "monthlyReturn": -0.02994843316144391,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.0658468861562872,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "STX",
         "country": "US",
         "weight": 0.0016548305035173911,
-        "monthlyReturn": -0.07629431534032016,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.1335622418176623,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "4004.T",
         "country": "JP",
         "weight": 0.0016502221459471222,
-        "monthlyReturn": 0.019327129563350143,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.08124552612741587,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8697.T",
         "country": "JP",
         "weight": 0.0016268888947724555,
-        "monthlyReturn": 0.046453089244851364,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.0038901601830663157,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "ADP",
         "country": "US",
         "weight": 0.001615710639075256,
-        "monthlyReturn": 0.02405124677608117,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.006521866821877609,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "SBUX",
         "country": "US",
         "weight": 0.0016045051613503972,
-        "monthlyReturn": -0.007712048769847657,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.043426329480857895,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "1802.T",
         "country": "JP",
         "weight": 0.0016026714558534903,
-        "monthlyReturn": 0.009386916984452931,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.005280140803754829,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "8830.T",
         "country": "JP",
         "weight": 0.0015935772541996825,
-        "monthlyReturn": 0.02346208869814026,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.012017167381974225,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "MRVL",
         "country": "US",
         "weight": 0.0015849518047683065,
-        "monthlyReturn": 0.02915998184702162,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.029093137902730937,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "8795.T",
         "country": "JP",
         "weight": 0.00154243438061923,
-        "monthlyReturn": -0.032861979685321674,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.07428799044015133,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "9104.T",
         "country": "JP",
         "weight": 0.001540545734084725,
-        "monthlyReturn": 0.010471976401180028,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.022418879056047225,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "7453.T",
         "country": "JP",
         "weight": 0.00149454488592794,
-        "monthlyReturn": -0.01050080775444262,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.021001615508885352,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "6988.T",
         "country": "JP",
         "weight": 0.0014913900558994571,
-        "monthlyReturn": -0.029543656027433363,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.05618570298074388,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "WDC",
         "country": "US",
         "weight": 0.001479554293705456,
-        "monthlyReturn": -0.05076827697412967,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.10613411847729359,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "3407.T",
         "country": "JP",
         "weight": 0.0014769632817036088,
-        "monthlyReturn": -0.015253203172666208,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": -0.06467358145210489,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "BKNG",
         "country": "US",
         "weight": 0.001457273078699477,
-        "monthlyReturn": 0.04280733474379539,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.017042462824360616,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "9532.T",
         "country": "JP",
         "weight": 0.0014239184181481655,
-        "monthlyReturn": 0.03740522325189555,
-        "lastDate": "2026-12-10"
+        "monthlyReturn": 0.018028643639427022,
+        "lastDate": "2026-12-11"
       },
       {
         "ticker": "SNDK",
         "country": "US",
         "weight": 0.0013604814750346422,
-        "monthlyReturn": 0.043041317729668016,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.04616761037812289,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "APP",
         "country": "US",
         "weight": 0.0013393753757927054,
-        "monthlyReturn": 0.05626993790633272,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.059581344444922246,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "MAR",
         "country": "US",
         "weight": 0.001226329152320219,
-        "monthlyReturn": 0.01357517835900146,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.0015929186332372947,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "CSX",
         "country": "US",
         "weight": 0.0012193721230780706,
-        "monthlyReturn": -0.034576511171809376,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.06351982297670433,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "REGN",
         "country": "US",
         "weight": 0.0011992507057380754,
-        "monthlyReturn": 0.08499384927262033,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.06806930864464555,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "CMCSA",
         "country": "US",
         "weight": 0.001171063260780344,
-        "monthlyReturn": 0.06758346804685256,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.032612962625710784,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "MRNA",
         "country": "US",
         "weight": 0.001164407574146704,
-        "monthlyReturn": 0.03454545706756851,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.013636376246933146,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "FTNT",
         "country": "US",
         "weight": 0.0011463430446207706,
-        "monthlyReturn": 0.2216662711744719,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.19095264420992009,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ADBE",
         "country": "US",
         "weight": 0.0011326571741287546,
-        "monthlyReturn": -0.07317504460475777,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.09134634400010111,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "MDLZ",
         "country": "US",
         "weight": 0.0011071279477726111,
-        "monthlyReturn": -0.005384394362327072,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.022734134887602786,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "CDNS",
         "country": "US",
         "weight": 0.0010798085977876304,
-        "monthlyReturn": 0.0076574963398627904,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.03932152965342284,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "SNPS",
         "country": "US",
         "weight": 0.0010449975419541686,
-        "monthlyReturn": 0.06603726473721583,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.031165489783653744,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "CEG",
         "country": "US",
         "weight": 0.0010345116011017663,
-        "monthlyReturn": -0.006885215884349427,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.04442621449955175,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "TMUS",
         "country": "US",
         "weight": 0.0010263239379314044,
-        "monthlyReturn": -0.032956034592616756,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.0431510506097772,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "MELI",
         "country": "US",
         "weight": 0.0010011246654184874,
-        "monthlyReturn": -0.0454860293940087,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.072913434787089,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "CTAS",
         "country": "US",
         "weight": 0.0009922221306140652,
-        "monthlyReturn": -0.0033367441640071993,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.019887000648381448,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ORLY",
         "country": "US",
         "weight": 0.0009817483547207826,
-        "monthlyReturn": -0.024092515416049953,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.0261270206376798,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ABNB",
         "country": "US",
         "weight": 0.0009166538371790036,
-        "monthlyReturn": 0.06013077572744341,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.029318903724237844,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "INTU",
         "country": "US",
         "weight": 0.0009148317860303564,
-        "monthlyReturn": 0.05684768878739299,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.03778695978537683,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "AEP",
         "country": "US",
         "weight": 0.0008928420220527052,
-        "monthlyReturn": 0.003694978238830915,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.024606897236731595,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "HON",
         "country": "US",
         "weight": 0.000882944910875874,
-        "monthlyReturn": 0.03716244509976674,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.000967548667335616,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ROST",
         "country": "US",
         "weight": 0.0008687665166373686,
-        "monthlyReturn": -0.08995588278353195,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.11343155163706009,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "PDD",
         "country": "US",
         "weight": 0.0008521802816192457,
-        "monthlyReturn": 0.014803040950527757,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.004099300974750308,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "NXPI",
         "country": "US",
         "weight": 0.0008366482596112505,
-        "monthlyReturn": 0.009654606952850475,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.031955226436062745,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "DASH",
         "country": "US",
         "weight": 0.0008082932368239566,
-        "monthlyReturn": 0.034512772910419764,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.0022188612724887147,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "MPWR",
         "country": "US",
         "weight": 0.0008009636056407485,
-        "monthlyReturn": 0.01860468779304192,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.03266319509564897,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "FAST",
         "country": "US",
         "weight": 0.0007801986898668292,
-        "monthlyReturn": 0.010398926893695482,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.022688613665862833,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "MNST",
         "country": "US",
         "weight": 0.0007630785003004984,
-        "monthlyReturn": 0.0442812917867661,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.013971114349594194,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "DDOG",
         "country": "US",
         "weight": 0.0007273504292751948,
-        "monthlyReturn": 0.08309410162166109,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.022033459713487025,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "IDXX",
         "country": "US",
         "weight": 0.0007152425590604373,
-        "monthlyReturn": 0.011485987699094702,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.005215747225036926,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "PCAR",
         "country": "US",
         "weight": 0.000712627666368629,
-        "monthlyReturn": 0.030869359373485894,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.007438428908019823,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "HONA",
         "country": "US",
         "weight": 0.0006717684112054074,
-        "monthlyReturn": 0.04748810967080108,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.0,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "XEL",
         "country": "US",
         "weight": 0.0006639540007849975,
-        "monthlyReturn": -0.01844513352668442,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.03565235574323977,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "PYPL",
         "country": "US",
         "weight": 0.0006545633866597374,
-        "monthlyReturn": -0.03478996957900504,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.07301779066594949,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ADSK",
         "country": "US",
         "weight": 0.0006457378039771882,
-        "monthlyReturn": -0.00802138270408359,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.035135376172562016,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "EXC",
         "country": "US",
         "weight": 0.0006131313209804567,
-        "monthlyReturn": -0.00428734947617615,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.020162334557421224,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "BKR",
         "country": "US",
         "weight": 0.0006115882027752167,
-        "monthlyReturn": 0.0018507125357005716,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.03927616297472014,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ROP",
         "country": "US",
         "weight": 0.0006101438230409552,
-        "monthlyReturn": -0.002021787225404914,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.025066522478751962,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "KDP",
         "country": "US",
         "weight": 0.0005972818781020224,
-        "monthlyReturn": -0.0034985112114844785,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.03527694202293952,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "EA",
@@ -4482,168 +4482,168 @@
         "ticker": "LITE",
         "country": "US",
         "weight": 0.0005728588922522421,
-        "monthlyReturn": 0.02176386360520044,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.030883438922725936,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "TTWO",
         "country": "US",
         "weight": 0.0005675171642636292,
-        "monthlyReturn": 0.00846991055031765,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.053209787199111735,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "PAYX",
         "country": "US",
         "weight": 0.0005321520769442738,
-        "monthlyReturn": 0.00654107776073487,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.01726847456562486,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "FANG",
         "country": "US",
         "weight": 0.000483970004625907,
-        "monthlyReturn": -0.014918083286219241,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.02437703173203054,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "GEHC",
         "country": "US",
         "weight": 0.00048104529093612446,
-        "monthlyReturn": -0.03104321756837214,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.06340998957716948,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "TER",
         "country": "US",
         "weight": 0.0004731904295871951,
-        "monthlyReturn": -0.05045469050149398,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.12196335457393626,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "WDAY",
         "country": "US",
         "weight": 0.000442825092398138,
-        "monthlyReturn": -0.012385255039643939,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.04615818850169706,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ALAB",
         "country": "US",
         "weight": 0.00043855784753952544,
-        "monthlyReturn": -0.14776056463068177,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.2039911308203991,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "MCHP",
         "country": "US",
         "weight": 0.0004263299971940984,
-        "monthlyReturn": -0.025595880932377746,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.08494637179928677,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ODFL",
         "country": "US",
         "weight": 0.0004202639379938933,
-        "monthlyReturn": 0.014472739000348733,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.03351916873136085,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "DXCM",
         "country": "US",
         "weight": 0.000398302878553026,
-        "monthlyReturn": -0.0611358938401908,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.08259976424591398,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "FER",
         "country": "US",
         "weight": 0.00039447783105952205,
-        "monthlyReturn": 0.017795384008781223,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.027352115422219825,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "AXON",
         "country": "US",
         "weight": 0.00036395793244918805,
-        "monthlyReturn": 0.12988586822796067,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.06210375118558664,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "RKLB",
         "country": "US",
         "weight": 0.0003594675223078297,
-        "monthlyReturn": 0.055060924245087906,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.02980191579189051,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "CPRT",
         "country": "US",
         "weight": 0.000346862926734302,
-        "monthlyReturn": 0.00691468813531837,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.05202502074563453,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "MSTR",
         "country": "US",
         "weight": 0.0003430545636033477,
-        "monthlyReturn": -0.1758758466242305,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.24371027889178065,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ARM",
         "country": "US",
         "weight": 0.0003135489827229982,
-        "monthlyReturn": -0.08787815632121043,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.13893526788972488,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "CCEP",
         "country": "US",
         "weight": 0.0003027203835443582,
-        "monthlyReturn": 0.05001289438055001,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.028628090539603468,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "KHC",
         "country": "US",
         "weight": 0.0002829864062635084,
-        "monthlyReturn": -0.007799665676893608,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.007105529974594349,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "ALNY",
         "country": "US",
         "weight": 0.0002779426076911127,
-        "monthlyReturn": 0.10356488272630959,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.0665028120907758,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "NBIS",
         "country": "US",
         "weight": 0.0002743632463205365,
-        "monthlyReturn": 0.021843414953395035,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.0790037538769971,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "CRWV",
         "country": "US",
         "weight": 0.0001950874759419834,
-        "monthlyReturn": -0.028961554022749803,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": -0.09122879258360983,
+        "lastDate": "2026-12-10"
       },
       {
         "ticker": "TRI",
         "country": "US",
         "weight": 0.00017701928630619148,
-        "monthlyReturn": 0.053510741958624486,
-        "lastDate": "2026-12-09"
+        "monthlyReturn": 0.004058138060505145,
+        "lastDate": "2026-12-10"
       }
     ],
     "displayOnly": true,
     "officialHistory": false,
     "definition": "Current-month display only: first available trading-day open to latest available close using the locked monthly Nani target."
   },
-  "mtdUpdatedAt": "2026-12-10T09:51:35.253012+00:00",
+  "mtdUpdatedAt": "2026-12-11T11:00:07.933512+00:00",
   "mtdTargetPolicy": "Locked to the forward-live-v4 rows archived for the allocation month when available."
 }
