@@ -8588,7 +8588,7 @@
   "nasdaq100Source": {
     "source": "https://raw.githubusercontent.com/thuningxu/sp500nq100/main/nasdaq100_components_history.csv",
     "method": "public NDX history + official 2026 Nasdaq changes; primary failed: HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=45)",
-    "asOf": "2026-12-22",
+    "asOf": "2026-12-23",
     "count": 103
   }
 }
