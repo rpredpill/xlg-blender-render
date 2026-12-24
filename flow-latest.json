@@ -3,9 +3,9 @@
   "version": 3,
   "ruleId": "FLOW_MEAN21_TOP5_EQUAL_QQQ_CALENDAR_QUARTERLY_V3",
   "ready": true,
-  "generatedAt": "2026-12-24T01:29:18.507188+00:00",
-  "signalDate": "2026-12-22",
-  "membershipRetrievedAt": "2026-12-24T01:29:18.507202+00:00",
+  "generatedAt": "2026-12-24T18:45:08.828660+00:00",
+  "signalDate": "2026-12-23",
+  "membershipRetrievedAt": "2026-12-24T18:45:08.828676+00:00",
   "membershipSource": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
   "priceSource": "Yahoo Finance daily close × volume; consolidated vendor data, not Alpaca IEX",
   "universeCount": 503,
@@ -15,31 +15,31 @@
   "rows": [
     {
       "ticker": "NVDA",
-      "score": 43805056072.6751,
+      "score": 38983823570.65651,
       "rank": 1,
       "weight": 0.2
     },
     {
       "ticker": "MU",
-      "score": 29951920298.9034,
+      "score": 29127032032.931084,
       "rank": 2,
       "weight": 0.2
     },
     {
       "ticker": "AAPL",
-      "score": 16020291483.079456,
+      "score": 15443929737.419783,
       "rank": 3,
       "weight": 0.2
     },
     {
       "ticker": "TSLA",
-      "score": 13699747069.607544,
+      "score": 13225800413.119507,
       "rank": 4,
       "weight": 0.2
     },
     {
-      "ticker": "AMD",
-      "score": 13257932082.09708,
+      "ticker": "MSFT",
+      "score": 12746512192.161198,
       "rank": 5,
       "weight": 0.2
     }
@@ -47,2517 +47,2517 @@
   "ranking": [
     {
       "ticker": "NVDA",
-      "score": 43805056072.6751,
+      "score": 38983823570.65651,
       "rank": 1
     },
     {
       "ticker": "MU",
-      "score": 29951920298.9034,
+      "score": 29127032032.931084,
       "rank": 2
     },
     {
       "ticker": "AAPL",
-      "score": 16020291483.079456,
+      "score": 15443929737.419783,
       "rank": 3
     },
     {
       "ticker": "TSLA",
-      "score": 13699747069.607544,
+      "score": 13225800413.119507,
       "rank": 4
     },
     {
-      "ticker": "AMD",
-      "score": 13257932082.09708,
+      "ticker": "MSFT",
+      "score": 12746512192.161198,
       "rank": 5
     },
     {
-      "ticker": "MSFT",
-      "score": 13186823216.415842,
+      "ticker": "AMD",
+      "score": 12456233452.421497,
       "rank": 6
     },
     {
       "ticker": "AVGO",
-      "score": 12396956772.092983,
+      "score": 12127915805.008224,
       "rank": 7
     },
     {
       "ticker": "AMZN",
-      "score": 11221644196.172878,
+      "score": 10870502975.971258,
       "rank": 8
     },
     {
-      "ticker": "GOOGL",
-      "score": 10342443171.84608,
+      "ticker": "SNDK",
+      "score": 10069582660.58466,
       "rank": 9
     },
     {
-      "ticker": "SNDK",
-      "score": 10266022547.836376,
+      "ticker": "GOOGL",
+      "score": 10018694459.58499,
       "rank": 10
     },
     {
       "ticker": "META",
-      "score": 9952427708.160982,
+      "score": 9690526606.590925,
       "rank": 11
     },
     {
       "ticker": "GOOG",
-      "score": 6836452859.608968,
+      "score": 6580915333.341472,
       "rank": 12
     },
     {
       "ticker": "INTC",
-      "score": 5909165730.034583,
+      "score": 5617049945.901943,
       "rank": 13
     },
     {
-      "ticker": "MRVL",
-      "score": 4297077128.489394,
+      "ticker": "LLY",
+      "score": 4192809850.508045,
       "rank": 14
     },
     {
-      "ticker": "LLY",
-      "score": 4269726785.816592,
+      "ticker": "MRVL",
+      "score": 4137973707.422166,
       "rank": 15
     },
     {
       "ticker": "ORCL",
-      "score": 4185661779.5111156,
+      "score": 4036330225.0258675,
       "rank": 16
     },
     {
       "ticker": "PANW",
-      "score": 3758986984.0153284,
+      "score": 3687263573.5475087,
       "rank": 17
     },
     {
-      "ticker": "PLTR",
-      "score": 3721596595.102801,
+      "ticker": "CSCO",
+      "score": 3664413493.2120185,
       "rank": 18
     },
     {
-      "ticker": "CSCO",
-      "score": 3521024136.508542,
+      "ticker": "PLTR",
+      "score": 3658003958.7070284,
       "rank": 19
     },
     {
-      "ticker": "CRWD",
-      "score": 3272448207.445272,
+      "ticker": "WMT",
+      "score": 3031456747.8797913,
       "rank": 20
     },
     {
-      "ticker": "DELL",
-      "score": 3196074663.473656,
+      "ticker": "BRK.B",
+      "score": 3030601143.5398645,
       "rank": 21
     },
     {
-      "ticker": "BRK.B",
-      "score": 3071634198.0483284,
+      "ticker": "DELL",
+      "score": 3012849910.5521064,
       "rank": 22
     },
     {
-      "ticker": "WMT",
-      "score": 3065791646.6576715,
+      "ticker": "CRWD",
+      "score": 2917756628.4771147,
       "rank": 23
     },
     {
       "ticker": "BE",
-      "score": 2897625834.0712047,
+      "score": 2823000626.1481876,
       "rank": 24
     },
     {
       "ticker": "V",
-      "score": 2865857028.3419657,
+      "score": 2776406053.5817466,
       "rank": 25
     },
     {
-      "ticker": "GEV",
-      "score": 2695795430.8622813,
+      "ticker": "JPM",
+      "score": 2669105752.92402,
       "rank": 26
     },
     {
-      "ticker": "JPM",
-      "score": 2694191722.0396495,
+      "ticker": "GEV",
+      "score": 2604194925.1781645,
       "rank": 27
     },
     {
-      "ticker": "COST",
-      "score": 2667818901.6720724,
+      "ticker": "MRNA",
+      "score": 2574184105.3211756,
       "rank": 28
     },
     {
-      "ticker": "MRNA",
-      "score": 2590126023.9049277,
+      "ticker": "COST",
+      "score": 2566846353.036935,
       "rank": 29
     },
     {
-      "ticker": "LRCX",
-      "score": 2582802541.410392,
+      "ticker": "NFLX",
+      "score": 2507660566.974931,
       "rank": 30
     },
     {
-      "ticker": "AMAT",
-      "score": 2578636237.0137534,
+      "ticker": "LRCX",
+      "score": 2487269553.4085956,
       "rank": 31
     },
     {
-      "ticker": "NFLX",
-      "score": 2539863676.621937,
+      "ticker": "APP",
+      "score": 2463132611.650449,
       "rank": 32
     },
     {
-      "ticker": "APP",
-      "score": 2446551053.471738,
+      "ticker": "AMAT",
+      "score": 2451905728.204927,
       "rank": 33
     },
     {
       "ticker": "LITE",
-      "score": 2425911526.6132174,
+      "score": 2324769364.299229,
       "rank": 34
     },
     {
-      "ticker": "TXN",
-      "score": 2421193937.044416,
+      "ticker": "XOM",
+      "score": 2313349399.0416026,
       "rank": 35
     },
     {
-      "ticker": "XOM",
-      "score": 2356196005.849929,
+      "ticker": "TXN",
+      "score": 2306897474.1014752,
       "rank": 36
     },
     {
-      "ticker": "UNH",
-      "score": 2342308549.2021832,
+      "ticker": "WDC",
+      "score": 2196138006.079683,
       "rank": 37
     },
     {
-      "ticker": "WDC",
-      "score": 2224412370.8356586,
+      "ticker": "UNH",
+      "score": 2192266440.5449276,
       "rank": 38
     },
     {
       "ticker": "STX",
-      "score": 2222223363.1043935,
+      "score": 2165995827.8516498,
       "rank": 39
     },
     {
-      "ticker": "JNJ",
-      "score": 2182220751.3680596,
+      "ticker": "BAC",
+      "score": 2143623875.0166392,
       "rank": 40
     },
     {
-      "ticker": "BAC",
-      "score": 2176769018.992324,
+      "ticker": "JNJ",
+      "score": 2111700812.7845402,
       "rank": 41
     },
     {
       "ticker": "MA",
-      "score": 2030792827.8686523,
+      "score": 1967905440.410505,
       "rank": 42
     },
     {
-      "ticker": "ADI",
-      "score": 2001666570.6128802,
+      "ticker": "COHR",
+      "score": 1921667694.9355352,
       "rank": 43
     },
     {
-      "ticker": "COHR",
-      "score": 1963695927.0012264,
+      "ticker": "IBM",
+      "score": 1908678392.6343646,
       "rank": 44
     },
     {
-      "ticker": "QCOM",
-      "score": 1948479745.3292847,
+      "ticker": "ADI",
+      "score": 1878282266.874622,
       "rank": 45
     },
     {
-      "ticker": "KO",
-      "score": 1947317195.3684125,
+      "ticker": "CAT",
+      "score": 1856250755.9677851,
       "rank": 46
     },
     {
-      "ticker": "GS",
-      "score": 1942447026.3201032,
+      "ticker": "KO",
+      "score": 1854681138.2661002,
       "rank": 47
     },
     {
-      "ticker": "IBM",
-      "score": 1919824485.1561046,
+      "ticker": "QCOM",
+      "score": 1838019224.681382,
       "rank": 48
     },
     {
-      "ticker": "CAT",
-      "score": 1903564047.84139,
+      "ticker": "GS",
+      "score": 1831971634.1698055,
       "rank": 49
     },
     {
-      "ticker": "ABBV",
-      "score": 1782991968.503825,
+      "ticker": "CRM",
+      "score": 1778936212.9849389,
       "rank": 50
     },
     {
-      "ticker": "CRM",
-      "score": 1782409584.5070975,
+      "ticker": "ABBV",
+      "score": 1740876086.6998582,
       "rank": 51
     },
     {
-      "ticker": "KLAC",
-      "score": 1756256157.3303223,
+      "ticker": "DIS",
+      "score": 1724487703.5797482,
       "rank": 52
     },
     {
-      "ticker": "CVX",
-      "score": 1734244499.5407104,
+      "ticker": "MRK",
+      "score": 1702019498.3120873,
       "rank": 53
     },
     {
-      "ticker": "DIS",
-      "score": 1709314560.3212628,
+      "ticker": "CVX",
+      "score": 1694435131.8847656,
       "rank": 54
     },
     {
-      "ticker": "MRK",
-      "score": 1701515318.8730876,
+      "ticker": "KLAC",
+      "score": 1671808656.3707623,
       "rank": 55
     },
     {
       "ticker": "PG",
-      "score": 1630825894.006493,
+      "score": 1604751060.6587727,
       "rank": 56
     },
     {
       "ticker": "NOW",
-      "score": 1613208212.402707,
+      "score": 1591748369.355556,
       "rank": 57
     },
     {
       "ticker": "HD",
-      "score": 1609325894.9443998,
+      "score": 1551550860.59207,
       "rank": 58
     },
     {
       "ticker": "ANET",
-      "score": 1573536769.6820214,
+      "score": 1542908039.615958,
       "rank": 59
     },
     {
-      "ticker": "GE",
-      "score": 1539953036.3568988,
+      "ticker": "LNG",
+      "score": 1541401037.4745686,
       "rank": 60
     },
     {
-      "ticker": "LNG",
-      "score": 1525533339.749,
+      "ticker": "GE",
+      "score": 1524180024.4890485,
       "rank": 61
     },
     {
-      "ticker": "AMGN",
-      "score": 1421181047.1140544,
+      "ticker": "ACN",
+      "score": 1411046470.9275746,
       "rank": 62
     },
     {
-      "ticker": "ACN",
-      "score": 1416624834.6990676,
+      "ticker": "AMGN",
+      "score": 1390295237.584432,
       "rank": 63
     },
     {
-      "ticker": "UBER",
-      "score": 1392181566.599074,
+      "ticker": "GILD",
+      "score": 1377932473.5929942,
       "rank": 64
     },
     {
-      "ticker": "C",
-      "score": 1386387227.5632222,
+      "ticker": "UBER",
+      "score": 1373200339.9418604,
       "rank": 65
     },
     {
-      "ticker": "GILD",
-      "score": 1382509949.25261,
+      "ticker": "C",
+      "score": 1355352744.5345924,
       "rank": 66
     },
     {
-      "ticker": "NXPI",
-      "score": 1357867461.5566435,
+      "ticker": "HOOD",
+      "score": 1312539370.6621807,
       "rank": 67
     },
     {
-      "ticker": "HOOD",
-      "score": 1336518090.0227501,
+      "ticker": "NXPI",
+      "score": 1309718897.1157255,
       "rank": 68
     },
     {
       "ticker": "PEP",
-      "score": 1334014642.7338374,
+      "score": 1301551578.018334,
       "rank": 69
     },
     {
       "ticker": "TMO",
-      "score": 1306223187.71217,
+      "score": 1285569129.847354,
       "rank": 70
     },
     {
       "ticker": "BA",
-      "score": 1284131738.4278798,
+      "score": 1260768713.904826,
       "rank": 71
     },
     {
-      "ticker": "APH",
-      "score": 1258207640.7800221,
+      "ticker": "MCD",
+      "score": 1219721083.2580566,
       "rank": 72
     },
     {
-      "ticker": "MCD",
-      "score": 1235417537.577747,
+      "ticker": "ADBE",
+      "score": 1209458128.7548246,
       "rank": 73
     },
     {
-      "ticker": "ADBE",
-      "score": 1219765350.4286993,
+      "ticker": "APH",
+      "score": 1206993482.0912316,
       "rank": 74
     },
     {
       "ticker": "MPWR",
-      "score": 1207444131.939988,
+      "score": 1152813822.5487118,
       "rank": 75
     },
     {
-      "ticker": "MS",
-      "score": 1173495856.1189198,
+      "ticker": "PM",
+      "score": 1136113779.7430856,
       "rank": 76
     },
     {
-      "ticker": "PM",
-      "score": 1166400109.28352,
+      "ticker": "MS",
+      "score": 1134357561.2082345,
       "rank": 77
     },
     {
       "ticker": "LIN",
-      "score": 1163981265.596081,
+      "score": 1129717790.9919376,
       "rank": 78
     },
     {
-      "ticker": "INTU",
-      "score": 1136114306.304641,
+      "ticker": "FTNT",
+      "score": 1125324527.3776827,
       "rank": 79
     },
     {
-      "ticker": "FTNT",
-      "score": 1126731237.9303706,
+      "ticker": "INTU",
+      "score": 1114056772.6609004,
       "rank": 80
     },
     {
-      "ticker": "T",
-      "score": 1097777103.1627202,
+      "ticker": "WFC",
+      "score": 1085827800.8973985,
       "rank": 81
     },
     {
-      "ticker": "VZ",
-      "score": 1096584008.240945,
+      "ticker": "T",
+      "score": 1083319417.8269613,
       "rank": 82
     },
     {
-      "ticker": "DDOG",
-      "score": 1083004319.517517,
+      "ticker": "VZ",
+      "score": 1080829130.132875,
       "rank": 83
     },
     {
-      "ticker": "WFC",
-      "score": 1082899265.7492864,
+      "ticker": "DDOG",
+      "score": 1064956301.302374,
       "rank": 84
     },
     {
-      "ticker": "VRT",
-      "score": 1070127862.4735514,
+      "ticker": "PFE",
+      "score": 1060574886.7786771,
       "rank": 85
     },
     {
       "ticker": "MCHP",
-      "score": 1063108828.7494841,
+      "score": 1032191688.7966701,
       "rank": 86
     },
     {
-      "ticker": "PFE",
-      "score": 1053555086.3950366,
+      "ticker": "MPC",
+      "score": 1024160141.2478492,
       "rank": 87
     },
     {
       "ticker": "TJX",
-      "score": 1052623136.2266177,
+      "score": 1023650908.8898432,
       "rank": 88
     },
     {
       "ticker": "CEG",
-      "score": 1049324151.5982492,
+      "score": 1018850772.9482015,
       "rank": 89
     },
     {
-      "ticker": "BKNG",
-      "score": 1047461243.402463,
+      "ticker": "VRT",
+      "score": 1015992215.5732654,
       "rank": 90
     },
     {
-      "ticker": "COIN",
-      "score": 1036875709.7578866,
+      "ticker": "KMB",
+      "score": 1010894424.7296288,
       "rank": 91
     },
     {
-      "ticker": "MPC",
-      "score": 1033676586.3680885,
+      "ticker": "BKNG",
+      "score": 1009038127.927435,
       "rank": 92
     },
     {
-      "ticker": "KMB",
-      "score": 1017975309.0884618,
+      "ticker": "COIN",
+      "score": 1007564849.4397118,
       "rank": 93
     },
     {
       "ticker": "SCHW",
-      "score": 1007532523.4443665,
+      "score": 994674301.4879136,
       "rank": 94
     },
     {
-      "ticker": "HLT",
-      "score": 989249285.6513613,
+      "ticker": "SNPS",
+      "score": 991817202.0605178,
       "rank": 95
     },
     {
-      "ticker": "HPE",
-      "score": 986155140.0210245,
+      "ticker": "HLT",
+      "score": 991243955.4494222,
       "rank": 96
     },
     {
-      "ticker": "SNPS",
-      "score": 982492022.9560488,
+      "ticker": "ISRG",
+      "score": 971179068.59872,
       "rank": 97
     },
     {
       "ticker": "MDT",
-      "score": 975628284.8088945,
+      "score": 953869286.3818578,
       "rank": 98
     },
     {
-      "ticker": "ISRG",
-      "score": 971774268.3519636,
+      "ticker": "PWR",
+      "score": 944064684.7083682,
       "rank": 99
     },
     {
-      "ticker": "PWR",
-      "score": 967062212.9629953,
+      "ticker": "VLO",
+      "score": 937953636.462257,
       "rank": 100
     },
     {
       "ticker": "ETN",
-      "score": 965631049.8277937,
+      "score": 937003710.0190662,
       "rank": 101
     },
     {
       "ticker": "COP",
-      "score": 948384481.0925438,
+      "score": 925901298.1164114,
       "rank": 102
     },
     {
-      "ticker": "VLO",
-      "score": 945716737.8467379,
+      "ticker": "HPE",
+      "score": 922704826.1647543,
       "rank": 103
     },
     {
-      "ticker": "NKE",
-      "score": 925414026.4279865,
+      "ticker": "BMY",
+      "score": 917146607.7334268,
       "rank": 104
     },
     {
-      "ticker": "BMY",
-      "score": 921474678.9852142,
+      "ticker": "GM",
+      "score": 917015983.8597978,
       "rank": 105
     },
     {
-      "ticker": "CVS",
-      "score": 910305786.331431,
+      "ticker": "NKE",
+      "score": 902035514.4173032,
       "rank": 106
     },
     {
-      "ticker": "CIEN",
-      "score": 909423182.6142085,
+      "ticker": "AXP",
+      "score": 898081768.251401,
       "rank": 107
     },
     {
-      "ticker": "AXP",
-      "score": 907232575.3769648,
+      "ticker": "CIEN",
+      "score": 885612751.5890212,
       "rank": 108
     },
     {
-      "ticker": "GM",
-      "score": 901385150.5659194,
+      "ticker": "CVS",
+      "score": 884796579.2865934,
       "rank": 109
     },
     {
-      "ticker": "TMUS",
-      "score": 893359538.3446103,
+      "ticker": "UNP",
+      "score": 875901066.528611,
       "rank": 110
     },
     {
-      "ticker": "NEE",
-      "score": 888267913.5519482,
+      "ticker": "TMUS",
+      "score": 871662781.8767729,
       "rank": 111
     },
     {
       "ticker": "REGN",
-      "score": 885300774.8883928,
+      "score": 868568902.0891463,
       "rank": 112
     },
     {
-      "ticker": "UNP",
-      "score": 885287209.9292574,
+      "ticker": "ABNB",
+      "score": 862160523.7136114,
       "rank": 113
     },
     {
-      "ticker": "TTWO",
-      "score": 878650245.6438338,
+      "ticker": "NEE",
+      "score": 859003696.3913327,
       "rank": 114
     },
     {
-      "ticker": "ABNB",
-      "score": 873269965.0143578,
+      "ticker": "BLK",
+      "score": 838991326.7380488,
       "rank": 115
     },
     {
-      "ticker": "SBUX",
-      "score": 863183622.954741,
+      "ticker": "PSX",
+      "score": 837119972.5955782,
       "rank": 116
     },
     {
-      "ticker": "BLK",
-      "score": 854253969.8707217,
+      "ticker": "SBUX",
+      "score": 833527849.8001826,
       "rank": 117
     },
     {
-      "ticker": "PSX",
-      "score": 853652316.8844314,
+      "ticker": "TTWO",
+      "score": 833065412.0117188,
       "rank": 118
     },
     {
-      "ticker": "COF",
-      "score": 847810770.610555,
+      "ticker": "CMCSA",
+      "score": 828580040.9727006,
       "rank": 119
     },
     {
-      "ticker": "CMCSA",
-      "score": 840569940.2369726,
+      "ticker": "COF",
+      "score": 826711312.80147,
       "rank": 120
     },
     {
-      "ticker": "GLW",
-      "score": 835207376.9121443,
+      "ticker": "SYK",
+      "score": 825699484.8759242,
       "rank": 121
     },
     {
       "ticker": "OKTA",
-      "score": 832310564.8389543,
+      "score": 817066855.9715635,
       "rank": 122
     },
     {
-      "ticker": "RTX",
-      "score": 828249439.2473494,
+      "ticker": "RKT",
+      "score": 816288216.2877083,
       "rank": 123
     },
     {
-      "ticker": "RKT",
-      "score": 827191754.3910435,
+      "ticker": "RTX",
+      "score": 813303872.8136336,
       "rank": 124
     },
     {
-      "ticker": "SYK",
-      "score": 822290724.6327718,
+      "ticker": "WELL",
+      "score": 810110317.0344034,
       "rank": 125
     },
     {
-      "ticker": "WELL",
-      "score": 820241511.6301763,
+      "ticker": "GLW",
+      "score": 791166300.5245754,
       "rank": 126
     },
     {
-      "ticker": "SMCI",
-      "score": 814990038.8971148,
+      "ticker": "DE",
+      "score": 782302256.2096006,
       "rank": 127
     },
     {
       "ticker": "TER",
-      "score": 810332538.2789248,
+      "score": 774071574.4882493,
       "rank": 128
     },
     {
-      "ticker": "DE",
-      "score": 809963365.4084705,
+      "ticker": "ABT",
+      "score": 773855540.3654189,
       "rank": 129
     },
     {
-      "ticker": "ABT",
-      "score": 787754869.494084,
+      "ticker": "SMCI",
+      "score": 771921535.1002829,
       "rank": 130
     },
     {
       "ticker": "VRTX",
-      "score": 780885936.091541,
+      "score": 766129743.5407366,
       "rank": 131
     },
     {
       "ticker": "MCK",
-      "score": 772717203.8853236,
+      "score": 754808473.567127,
       "rank": 132
     },
     {
       "ticker": "SPGI",
-      "score": 761575716.3209461,
+      "score": 745954175.7811047,
       "rank": 133
     },
     {
       "ticker": "CDNS",
-      "score": 753344812.2747512,
+      "score": 743171300.8882068,
       "rank": 134
     },
     {
-      "ticker": "NEM",
-      "score": 749962059.5947993,
+      "ticker": "ADP",
+      "score": 726161450.4661924,
       "rank": 135
     },
     {
-      "ticker": "DASH",
-      "score": 746906335.7051305,
+      "ticker": "NEM",
+      "score": 723101757.9562232,
       "rank": 136
     },
     {
-      "ticker": "FCX",
-      "score": 740360388.2997967,
+      "ticker": "DHR",
+      "score": 719121411.7058164,
       "rank": 137
     },
     {
-      "ticker": "DHR",
-      "score": 737764735.597011,
+      "ticker": "FCX",
+      "score": 709547912.3214903,
       "rank": 138
     },
     {
-      "ticker": "ADP",
-      "score": 723528158.4071568,
+      "ticker": "CB",
+      "score": 703502213.5608492,
       "rank": 139
     },
     {
-      "ticker": "CB",
-      "score": 721767945.0567336,
+      "ticker": "DASH",
+      "score": 701630777.3167201,
       "rank": 140
     },
     {
       "ticker": "BSX",
-      "score": 700214370.953351,
+      "score": 692155269.7009677,
       "rank": 141
     },
     {
       "ticker": "LMT",
-      "score": 695188816.2054152,
+      "score": 689594768.4581938,
       "rank": 142
     },
     {
       "ticker": "TGT",
-      "score": 693656512.4750047,
+      "score": 685605442.2398885,
       "rank": 143
     },
     {
-      "ticker": "F",
-      "score": 692905344.5757911,
+      "ticker": "MAR",
+      "score": 681796723.9824568,
       "rank": 144
     },
     {
-      "ticker": "MAR",
-      "score": 689132567.6478795,
+      "ticker": "F",
+      "score": 680161828.3319383,
       "rank": 145
     },
     {
       "ticker": "AZO",
-      "score": 681308112.5267392,
+      "score": 676757448.7758092,
       "rank": 146
     },
     {
-      "ticker": "EQIX",
-      "score": 677761150.3696986,
+      "ticker": "XEL",
+      "score": 671436317.141106,
       "rank": 147
     },
     {
-      "ticker": "XEL",
-      "score": 677721933.6024693,
+      "ticker": "EQIX",
+      "score": 660802011.0944475,
       "rank": 148
     },
     {
-      "ticker": "LOW",
-      "score": 670621104.0517172,
+      "ticker": "SN",
+      "score": 659946906.356085,
       "rank": 149
     },
     {
-      "ticker": "CI",
-      "score": 656592752.162897,
+      "ticker": "LOW",
+      "score": 652331520.3852335,
       "rank": 150
     },
     {
-      "ticker": "JCI",
-      "score": 655702933.8376726,
+      "ticker": "HCA",
+      "score": 647689276.878575,
       "rank": 151
     },
     {
-      "ticker": "ON",
-      "score": 653259534.7187587,
+      "ticker": "PGR",
+      "score": 645079196.1565291,
       "rank": 152
     },
     {
-      "ticker": "SN",
-      "score": 652424859.2866443,
+      "ticker": "CI",
+      "score": 643536052.6728312,
       "rank": 153
     },
     {
-      "ticker": "ROST",
-      "score": 650959297.0482962,
+      "ticker": "RCL",
+      "score": 636419712.8510975,
       "rank": 154
     },
     {
-      "ticker": "ELV",
-      "score": 644613076.490275,
+      "ticker": "JCI",
+      "score": 632980633.7438674,
       "rank": 155
     },
     {
-      "ticker": "RCL",
-      "score": 641154769.2493258,
+      "ticker": "MSI",
+      "score": 631947517.9841541,
       "rank": 156
     },
     {
-      "ticker": "MSI",
-      "score": 640524420.4133533,
+      "ticker": "ROST",
+      "score": 630553894.9389503,
       "rank": 157
     },
     {
-      "ticker": "VST",
-      "score": 640361128.3581688,
+      "ticker": "ON",
+      "score": 629315325.9615943,
       "rank": 158
     },
     {
-      "ticker": "PGR",
-      "score": 639814477.8281076,
+      "ticker": "VST",
+      "score": 628784725.2994719,
       "rank": 159
     },
     {
-      "ticker": "TRV",
-      "score": 639607492.3296248,
+      "ticker": "ICE",
+      "score": 628573896.8705677,
       "rank": 160
     },
     {
-      "ticker": "CMG",
-      "score": 639008888.1058284,
+      "ticker": "TRV",
+      "score": 628355764.2857143,
       "rank": 161
     },
     {
-      "ticker": "CME",
-      "score": 637265765.0596982,
+      "ticker": "ELV",
+      "score": 628011022.7543422,
       "rank": 162
     },
     {
-      "ticker": "HCA",
-      "score": 636683301.8595377,
+      "ticker": "AKAM",
+      "score": 626615723.6578078,
       "rank": 163
     },
     {
-      "ticker": "CMI",
-      "score": 635726660.1495652,
+      "ticker": "CMG",
+      "score": 626478620.2479953,
       "rank": 164
     },
     {
-      "ticker": "ICE",
-      "score": 634213397.4254063,
+      "ticker": "CME",
+      "score": 620307330.2292597,
       "rank": 165
     },
     {
       "ticker": "HON",
-      "score": 630420926.712908,
+      "score": 616782572.5209554,
       "rank": 166
     },
     {
       "ticker": "MDLZ",
-      "score": 627928383.7274278,
+      "score": 613990026.0874975,
       "rank": 167
     },
     {
-      "ticker": "URI",
-      "score": 626186789.7542318,
+      "ticker": "ROIV",
+      "score": 609958382.6889765,
       "rank": 168
     },
     {
-      "ticker": "AKAM",
-      "score": 623429088.381631,
+      "ticker": "MO",
+      "score": 609165091.8171474,
       "rank": 169
     },
     {
-      "ticker": "MO",
-      "score": 623238683.6361113,
+      "ticker": "WMB",
+      "score": 608846378.0188425,
       "rank": 170
     },
     {
-      "ticker": "WMB",
-      "score": 616718710.9637306,
+      "ticker": "HONA",
+      "score": 604380941.074335,
       "rank": 171
     },
     {
-      "ticker": "ROIV",
-      "score": 612952796.875781,
+      "ticker": "URI",
+      "score": 603457029.343378,
       "rank": 172
     },
     {
-      "ticker": "HONA",
-      "score": 605660613.4769258,
+      "ticker": "CMI",
+      "score": 602105986.2713041,
       "rank": 173
     },
     {
-      "ticker": "SHW",
-      "score": 605202868.6458043,
+      "ticker": "ORLY",
+      "score": 592138856.465367,
       "rank": 174
     },
     {
-      "ticker": "CVNA",
-      "score": 604443145.1314291,
+      "ticker": "AXON",
+      "score": 589512804.033116,
       "rank": 175
     },
     {
       "ticker": "TT",
-      "score": 597689997.0178514,
+      "score": 585920454.4538225,
       "rank": 176
     },
     {
-      "ticker": "ORLY",
-      "score": 595457104.8060099,
+      "ticker": "SHW",
+      "score": 585673446.097383,
       "rank": 177
     },
     {
-      "ticker": "MMM",
-      "score": 595337109.9995931,
+      "ticker": "CVNA",
+      "score": 584496760.3690737,
       "rank": 178
     },
     {
       "ticker": "HUM",
-      "score": 593258621.5672084,
+      "score": 583433932.4954078,
       "rank": 179
     },
     {
-      "ticker": "AXON",
-      "score": 592081278.3861433,
+      "ticker": "EBAY",
+      "score": 580571317.9342724,
       "rank": 180
     },
     {
-      "ticker": "SO",
-      "score": 591389849.3833269,
+      "ticker": "MMM",
+      "score": 579645087.7320063,
       "rank": 181
     },
     {
       "ticker": "EOG",
-      "score": 591241920.0504122,
+      "score": 579295838.7540544,
       "rank": 182
     },
     {
-      "ticker": "EBAY",
-      "score": 588410135.1267134,
+      "ticker": "SO",
+      "score": 578204505.7794844,
       "rank": 183
     },
     {
-      "ticker": "PH",
-      "score": 583891041.6718982,
+      "ticker": "CCL",
+      "score": 575822189.6487645,
       "rank": 184
     },
     {
-      "ticker": "HWM",
-      "score": 583462887.4139695,
+      "ticker": "PH",
+      "score": 566901449.7183664,
       "rank": 185
     },
     {
       "ticker": "UPS",
-      "score": 581248180.4881868,
+      "score": 565349281.4206442,
       "rank": 186
     },
     {
-      "ticker": "CCL",
-      "score": 576752674.4975771,
+      "ticker": "FFIV",
+      "score": 562522581.7324684,
       "rank": 187
     },
     {
-      "ticker": "DUK",
-      "score": 565996623.2596987,
+      "ticker": "DVN",
+      "score": 561299477.3585546,
       "rank": 188
     },
     {
-      "ticker": "DVN",
-      "score": 565446537.7769834,
+      "ticker": "HWM",
+      "score": 554930733.1813993,
       "rank": 189
     },
     {
-      "ticker": "CL",
-      "score": 563901381.5129598,
+      "ticker": "CAH",
+      "score": 552810698.5114688,
       "rank": 190
     },
     {
-      "ticker": "CAH",
-      "score": 562199307.8755697,
+      "ticker": "DUK",
+      "score": 549704548.0373564,
       "rank": 191
     },
     {
-      "ticker": "FFIV",
-      "score": 560765636.403983,
+      "ticker": "CHTR",
+      "score": 549528181.4238049,
       "rank": 192
     },
     {
       "ticker": "CSX",
-      "score": 558057479.5995803,
+      "score": 548760984.8694211,
       "rank": 193
     },
     {
-      "ticker": "CHTR",
-      "score": 554955096.1595081,
+      "ticker": "DXCM",
+      "score": 538666531.7522684,
       "rank": 194
     },
     {
-      "ticker": "LYV",
-      "score": 548048321.7830113,
+      "ticker": "AMT",
+      "score": 536081282.7200753,
       "rank": 195
     },
     {
-      "ticker": "FIX",
-      "score": 547710873.8670713,
+      "ticker": "PYPL",
+      "score": 533319917.9995582,
       "rank": 196
     },
     {
-      "ticker": "PYPL",
-      "score": 545734524.6911004,
+      "ticker": "CL",
+      "score": 533163706.5880912,
       "rank": 197
     },
     {
-      "ticker": "BX",
-      "score": 543562300.0244141,
+      "ticker": "LYV",
+      "score": 532903103.31820536,
       "rank": 198
     },
     {
-      "ticker": "DXCM",
-      "score": 543428445.7192194,
+      "ticker": "BX",
+      "score": 532128421.82588124,
       "rank": 199
     },
     {
-      "ticker": "AMT",
-      "score": 540154320.5281576,
+      "ticker": "PLD",
+      "score": 529135648.34057033,
       "rank": 200
     },
     {
-      "ticker": "PLD",
-      "score": 536949623.7469628,
+      "ticker": "COR",
+      "score": 525376133.10764855,
       "rank": 201
     },
     {
-      "ticker": "CTAS",
-      "score": 536328695.42708623,
+      "ticker": "FIX",
+      "score": 524500704.50206935,
       "rank": 202
     },
     {
-      "ticker": "KDP",
-      "score": 536322458.89700025,
+      "ticker": "CTAS",
+      "score": 520316350.94466436,
       "rank": 203
     },
     {
-      "ticker": "MNST",
-      "score": 527625037.2755868,
+      "ticker": "KDP",
+      "score": 514589799.8216175,
       "rank": 204
     },
     {
-      "ticker": "COR",
-      "score": 522805142.0712426,
+      "ticker": "MRSH",
+      "score": 511799100.93572706,
       "rank": 205
     },
     {
-      "ticker": "MRSH",
-      "score": 521267997.5912185,
+      "ticker": "EMR",
+      "score": 506797099.8334612,
       "rank": 206
     },
     {
-      "ticker": "EMR",
-      "score": 513955151.0710217,
+      "ticker": "MNST",
+      "score": 502329119.41372097,
       "rank": 207
     },
     {
       "ticker": "MLM",
-      "score": 512016885.4117257,
+      "score": 501918317.0157296,
       "rank": 208
     },
     {
       "ticker": "SLB",
-      "score": 503190817.63189405,
+      "score": 493170858.74077934,
       "rank": 209
     },
     {
       "ticker": "ADSK",
-      "score": 497992229.23416865,
+      "score": 486365216.94408596,
       "rank": 210
     },
     {
-      "ticker": "KKR",
-      "score": 496823588.57788813,
+      "ticker": "CPRT",
+      "score": 481853959.6370515,
       "rank": 211
     },
     {
       "ticker": "KR",
-      "score": 491377099.77565944,
+      "score": 478425227.5810968,
       "rank": 212
     },
     {
-      "ticker": "ALL",
-      "score": 485347573.1839861,
+      "ticker": "KKR",
+      "score": 477485509.53478134,
       "rank": 213
     },
     {
-      "ticker": "WM",
-      "score": 484985495.8884103,
+      "ticker": "ALL",
+      "score": 475991610.6787545,
       "rank": 214
     },
     {
-      "ticker": "KEYS",
-      "score": 483498420.2178955,
+      "ticker": "BIIB",
+      "score": 473323426.02233887,
       "rank": 215
     },
     {
       "ticker": "USB",
-      "score": 477923745.73269796,
+      "score": 472838245.3115009,
       "rank": 216
     },
     {
-      "ticker": "CPRT",
-      "score": 477508803.5223007,
+      "ticker": "ODFL",
+      "score": 469130077.4435134,
       "rank": 217
     },
     {
-      "ticker": "ODFL",
-      "score": 477156543.7874204,
+      "ticker": "WM",
+      "score": 466962467.6981608,
       "rank": 218
     },
     {
-      "ticker": "BIIB",
-      "score": 477072004.15068126,
+      "ticker": "PNC",
+      "score": 460331124.90307033,
       "rank": 219
     },
     {
-      "ticker": "OXY",
-      "score": 471571579.01958287,
+      "ticker": "HPQ",
+      "score": 459256994.2705699,
       "rank": 220
     },
     {
-      "ticker": "HPQ",
-      "score": 462533459.31464607,
+      "ticker": "DAL",
+      "score": 457038833.9824495,
       "rank": 221
     },
     {
-      "ticker": "DAL",
-      "score": 462074761.69244677,
+      "ticker": "ULTA",
+      "score": 456490832.6264881,
       "rank": 222
     },
     {
-      "ticker": "DLR",
-      "score": 460203141.4937337,
+      "ticker": "APO",
+      "score": 455420229.19257027,
       "rank": 223
     },
     {
-      "ticker": "APO",
-      "score": 459584769.9690682,
+      "ticker": "KEYS",
+      "score": 453980651.7742339,
       "rank": 224
     },
     {
-      "ticker": "PNC",
-      "score": 458431676.8064953,
+      "ticker": "OXY",
+      "score": 451189031.14805675,
       "rank": 225
     },
     {
-      "ticker": "ULTA",
-      "score": 454409346.5529669,
+      "ticker": "AEP",
+      "score": 451149463.36818874,
       "rank": 226
     },
     {
-      "ticker": "NOC",
-      "score": 451539284.1785249,
+      "ticker": "CARR",
+      "score": 448076463.62014043,
       "rank": 227
     },
     {
-      "ticker": "CARR",
-      "score": 451469268.5351417,
+      "ticker": "DLR",
+      "score": 445102792.57456464,
       "rank": 228
     },
     {
-      "ticker": "EQT",
-      "score": 451455917.7293868,
+      "ticker": "NOC",
+      "score": 444204049.4541713,
       "rank": 229
     },
     {
-      "ticker": "AEP",
-      "score": 449402171.6540382,
+      "ticker": "KMI",
+      "score": 443950007.7408927,
       "rank": 230
     },
     {
-      "ticker": "KMI",
-      "score": 446892451.10767907,
+      "ticker": "EQT",
+      "score": 443018276.4783223,
       "rank": 231
     },
     {
-      "ticker": "XYZ",
-      "score": 445829567.4609956,
+      "ticker": "TRGP",
+      "score": 438758665.15677315,
       "rank": 232
     },
     {
-      "ticker": "CRH",
-      "score": 442923168.4658959,
+      "ticker": "FLEX",
+      "score": 438048546.3387262,
       "rank": 233
     },
     {
-      "ticker": "WDAY",
-      "score": 442817508.8236491,
+      "ticker": "BNY",
+      "score": 434888198.1554304,
       "rank": 234
     },
     {
-      "ticker": "TRGP",
-      "score": 441666831.81283134,
+      "ticker": "WDAY",
+      "score": 434855646.75801593,
       "rank": 235
     },
     {
       "ticker": "TEL",
-      "score": 439394225.9209043,
+      "score": 433305028.0292329,
       "rank": 236
     },
     {
-      "ticker": "BNY",
-      "score": 438179273.2751756,
+      "ticker": "CRH",
+      "score": 430959510.6745765,
       "rank": 237
     },
     {
-      "ticker": "FLEX",
-      "score": 430758555.451493,
+      "ticker": "LEN",
+      "score": 429543522.145353,
       "rank": 238
     },
     {
       "ticker": "SRE",
-      "score": 430750690.7083421,
+      "score": 428285659.6026466,
       "rank": 239
     },
     {
       "ticker": "RDDT",
-      "score": 430734645.14443535,
+      "score": 427395857.30416435,
       "rank": 240
     },
     {
-      "ticker": "TDG",
-      "score": 430388696.3797433,
+      "ticker": "JBL",
+      "score": 426995591.40203565,
       "rank": 241
     },
     {
-      "ticker": "AJG",
-      "score": 429436186.3956996,
+      "ticker": "XYZ",
+      "score": 426468631.35830104,
       "rank": 242
     },
     {
-      "ticker": "UAL",
-      "score": 428658269.7886876,
+      "ticker": "HBAN",
+      "score": 418746753.43528473,
       "rank": 243
     },
     {
-      "ticker": "JBL",
-      "score": 425390029.40928143,
+      "ticker": "AJG",
+      "score": 417855717.25304013,
       "rank": 244
     },
     {
-      "ticker": "LEN",
-      "score": 423996534.90286326,
+      "ticker": "PCAR",
+      "score": 417031306.7867097,
       "rank": 245
     },
     {
-      "ticker": "HBAN",
-      "score": 423379857.3314894,
+      "ticker": "UAL",
+      "score": 416483436.86243695,
       "rank": 246
     },
     {
-      "ticker": "PCAR",
-      "score": 421577304.59314984,
+      "ticker": "NDAQ",
+      "score": 416383117.0674642,
       "rank": 247
     },
     {
-      "ticker": "WAT",
-      "score": 419791958.01551455,
+      "ticker": "PCG",
+      "score": 412912416.10497975,
       "rank": 248
     },
     {
-      "ticker": "KHC",
-      "score": 419129907.4332646,
+      "ticker": "EW",
+      "score": 412788531.8044753,
       "rank": 249
     },
     {
-      "ticker": "EW",
-      "score": 418421505.1943098,
+      "ticker": "DG",
+      "score": 411800009.65459913,
       "rank": 250
     },
     {
-      "ticker": "NDAQ",
-      "score": 418166760.6247312,
+      "ticker": "WAT",
+      "score": 410058075.0948951,
       "rank": 251
     },
     {
-      "ticker": "FDX",
-      "score": 412469132.0138114,
+      "ticker": "TDG",
+      "score": 409694096.1268834,
       "rank": 252
     },
     {
-      "ticker": "DG",
-      "score": 412434164.83750117,
+      "ticker": "KHC",
+      "score": 408200575.0409535,
       "rank": 253
     },
     {
-      "ticker": "PCG",
-      "score": 412313222.3052661,
+      "ticker": "FICO",
+      "score": 406637058.1371489,
       "rank": 254
     },
     {
-      "ticker": "FICO",
-      "score": 411920630.83176386,
+      "ticker": "GD",
+      "score": 405840969.6387881,
       "rank": 255
     },
     {
-      "ticker": "GD",
-      "score": 410819142.7589053,
+      "ticker": "LULU",
+      "score": 404947544.3506513,
       "rank": 256
     },
     {
-      "ticker": "VEEV",
-      "score": 407982638.5265532,
+      "ticker": "FDX",
+      "score": 404812004.498291,
       "rank": 257
     },
     {
-      "ticker": "ETR",
-      "score": 405648782.3329017,
+      "ticker": "VEEV",
+      "score": 401775334.50680685,
       "rank": 258
     },
     {
-      "ticker": "ECL",
-      "score": 405190718.1239537,
+      "ticker": "GWW",
+      "score": 401061802.90876114,
       "rank": 259
     },
     {
       "ticker": "NUE",
-      "score": 403441361.26294816,
+      "score": 400131388.4703863,
       "rank": 260
     },
     {
-      "ticker": "LULU",
-      "score": 401325324.8053778,
+      "ticker": "ZTS",
+      "score": 398650830.6812831,
       "rank": 261
     },
     {
-      "ticker": "ZTS",
-      "score": 400299874.59695,
+      "ticker": "ETR",
+      "score": 393835433.274587,
       "rank": 262
     },
     {
-      "ticker": "GWW",
-      "score": 398911360.09405226,
+      "ticker": "ECL",
+      "score": 393648315.29889786,
       "rank": 263
     },
     {
-      "ticker": "EL",
-      "score": 397871206.7978632,
+      "ticker": "VRSK",
+      "score": 393279091.05900353,
       "rank": 264
     },
     {
-      "ticker": "ROK",
-      "score": 394643407.9852876,
+      "ticker": "NTAP",
+      "score": 388631704.9999419,
       "rank": 265
     },
     {
-      "ticker": "VRSK",
-      "score": 394636914.0260969,
+      "ticker": "TFC",
+      "score": 387247421.0665385,
       "rank": 266
     },
     {
-      "ticker": "NTAP",
-      "score": 394001449.7775123,
+      "ticker": "IDXX",
+      "score": 386188028.5403297,
       "rank": 267
     },
     {
-      "ticker": "TFC",
-      "score": 393825387.90673757,
+      "ticker": "EL",
+      "score": 385488577.1991548,
       "rank": 268
     },
     {
-      "ticker": "NRG",
-      "score": 390219238.8593038,
+      "ticker": "MET",
+      "score": 384422305.8739435,
       "rank": 269
     },
     {
-      "ticker": "TWLO",
-      "score": 389361439.80240595,
+      "ticker": "ROK",
+      "score": 384255797.81436014,
       "rank": 270
     },
     {
-      "ticker": "IDXX",
-      "score": 389142098.899042,
+      "ticker": "FOXA",
+      "score": 383332845.8119347,
       "rank": 271
     },
     {
       "ticker": "MCO",
-      "score": 389112894.6912493,
+      "score": 382217825.5634126,
       "rank": 272
     },
     {
-      "ticker": "MET",
-      "score": 388161862.5158764,
+      "ticker": "AON",
+      "score": 381354951.3052804,
       "rank": 273
     },
     {
-      "ticker": "IBKR",
-      "score": 387678985.17209005,
+      "ticker": "TWLO",
+      "score": 379120532.0255098,
       "rank": 274
     },
     {
-      "ticker": "DLTR",
-      "score": 385655440.82932246,
+      "ticker": "BKR",
+      "score": 376586950.9109679,
       "rank": 275
     },
     {
-      "ticker": "BKR",
-      "score": 383527071.7332204,
+      "ticker": "NRG",
+      "score": 376430123.22238743,
       "rank": 276
     },
     {
-      "ticker": "ROP",
-      "score": 383260012.88074315,
+      "ticker": "IBKR",
+      "score": 375035663.63507223,
       "rank": 277
     },
     {
-      "ticker": "FOXA",
-      "score": 382040445.89385986,
+      "ticker": "O",
+      "score": 371847962.06258136,
       "rank": 278
     },
     {
-      "ticker": "O",
-      "score": 380976516.4894286,
+      "ticker": "ROP",
+      "score": 371651037.1390206,
       "rank": 279
     },
     {
-      "ticker": "AON",
-      "score": 379442942.3331124,
+      "ticker": "DLTR",
+      "score": 369119636.08383906,
       "rank": 280
     },
     {
-      "ticker": "BDX",
-      "score": 378937520.5223447,
+      "ticker": "DHI",
+      "score": 367885551.6440255,
       "rank": 281
     },
     {
-      "ticker": "FANG",
-      "score": 375884336.73568,
+      "ticker": "HSY",
+      "score": 366659238.85963076,
       "rank": 282
     },
     {
-      "ticker": "HSY",
-      "score": 374445673.63339376,
+      "ticker": "VMC",
+      "score": 365490493.93296015,
       "rank": 283
     },
     {
       "ticker": "EXC",
-      "score": 372823986.24238515,
+      "score": 364882969.9840182,
       "rank": 284
     },
     {
-      "ticker": "FSLR",
-      "score": 371356705.4604667,
+      "ticker": "FANG",
+      "score": 364845858.9319865,
       "rank": 285
     },
     {
-      "ticker": "VMC",
-      "score": 370443849.7526623,
+      "ticker": "FSLR",
+      "score": 363073802.410816,
       "rank": 286
     },
     {
-      "ticker": "BBY",
-      "score": 370131705.0352551,
+      "ticker": "BDX",
+      "score": 361288935.54135275,
       "rank": 287
     },
     {
-      "ticker": "DHI",
-      "score": 369616843.225243,
+      "ticker": "FISV",
+      "score": 358011450.37080675,
       "rank": 288
     },
     {
-      "ticker": "FAST",
-      "score": 366656008.8309697,
+      "ticker": "DECK",
+      "score": 355255760.0171407,
       "rank": 289
     },
     {
-      "ticker": "DECK",
-      "score": 362510757.21886045,
+      "ticker": "ECHO",
+      "score": 355076860.7448396,
       "rank": 290
     },
     {
-      "ticker": "CBOE",
-      "score": 359452011.92031133,
+      "ticker": "FAST",
+      "score": 354517103.93932885,
       "rank": 291
     },
     {
-      "ticker": "RSG",
-      "score": 357535905.5523827,
+      "ticker": "ITW",
+      "score": 353724601.61060154,
       "rank": 292
     },
     {
-      "ticker": "ITW",
-      "score": 356730676.7166864,
+      "ticker": "D",
+      "score": 353129601.7895835,
       "rank": 293
     },
     {
       "ticker": "FITB",
-      "score": 356721235.5001722,
+      "score": 350725737.47124445,
       "rank": 294
     },
     {
       "ticker": "VMRK",
-      "score": 355586052.91995096,
+      "score": 350706092.10375834,
       "rank": 295
     },
     {
-      "ticker": "ECHO",
-      "score": 354010573.5231309,
+      "ticker": "RSG",
+      "score": 349289954.84393895,
       "rank": 296
     },
     {
-      "ticker": "IQV",
-      "score": 353939271.73258466,
+      "ticker": "CASY",
+      "score": 348780284.32704383,
       "rank": 297
     },
     {
       "ticker": "GIS",
-      "score": 351788190.55189407,
+      "score": 346743344.2313331,
       "rank": 298
     },
     {
-      "ticker": "CASY",
-      "score": 349396191.55244374,
+      "ticker": "IQV",
+      "score": 344340665.1780628,
       "rank": 299
     },
     {
-      "ticker": "TSCO",
-      "score": 348917491.71712965,
+      "ticker": "BBY",
+      "score": 343936309.9122547,
       "rank": 300
     },
     {
-      "ticker": "D",
-      "score": 348803546.83665323,
+      "ticker": "PPL",
+      "score": 343248455.16935074,
       "rank": 301
     },
     {
-      "ticker": "FISV",
-      "score": 347094104.9826849,
+      "ticker": "HAL",
+      "score": 341668134.720984,
       "rank": 302
     },
     {
-      "ticker": "AME",
-      "score": 344635296.43445694,
+      "ticker": "IR",
+      "score": 339894328.98290724,
       "rank": 303
     },
     {
-      "ticker": "P",
-      "score": 340106802.9769534,
+      "ticker": "TSCO",
+      "score": 338749502.96601796,
       "rank": 304
     },
     {
-      "ticker": "HAL",
-      "score": 340047631.553877,
+      "ticker": "CTSH",
+      "score": 338719352.87030536,
       "rank": 305
     },
     {
-      "ticker": "IR",
-      "score": 339104390.016029,
+      "ticker": "SPG",
+      "score": 337219628.6103748,
       "rank": 306
     },
     {
-      "ticker": "VTR",
-      "score": 338405877.0544143,
+      "ticker": "CBOE",
+      "score": 337102129.426938,
       "rank": 307
     },
     {
-      "ticker": "CTSH",
-      "score": 338264394.3887438,
+      "ticker": "VTR",
+      "score": 334201375.10067165,
       "rank": 308
     },
     {
-      "ticker": "PPL",
-      "score": 338264115.75511754,
+      "ticker": "AME",
+      "score": 332718127.22589403,
       "rank": 309
     },
     {
-      "ticker": "A",
-      "score": 337742538.0763463,
+      "ticker": "P",
+      "score": 332542714.5812988,
       "rank": 310
     },
     {
-      "ticker": "SPG",
-      "score": 337217278.7237258,
+      "ticker": "VRSN",
+      "score": 332109219.27359444,
       "rank": 311
     },
     {
-      "ticker": "VRSN",
-      "score": 336161331.24840146,
+      "ticker": "CNC",
+      "score": 328269880.4551079,
       "rank": 312
     },
     {
       "ticker": "AWK",
-      "score": 334268397.3890759,
+      "score": 327118691.0093035,
       "rank": 313
     },
     {
-      "ticker": "MSCI",
-      "score": 331770120.88361466,
+      "ticker": "TPR",
+      "score": 326896754.58003455,
       "rank": 314
     },
     {
-      "ticker": "KEY",
-      "score": 330620056.63386756,
+      "ticker": "YUM",
+      "score": 326348201.0546003,
       "rank": 315
     },
     {
-      "ticker": "TPR",
-      "score": 330431027.47123355,
+      "ticker": "MSCI",
+      "score": 326155176.91941035,
       "rank": 316
     },
     {
-      "ticker": "EXPE",
-      "score": 330428062.999689,
+      "ticker": "A",
+      "score": 324680224.8386928,
       "rank": 317
     },
     {
-      "ticker": "YUM",
-      "score": 328831776.8280756,
+      "ticker": "EXPE",
+      "score": 323363945.5891927,
       "rank": 318
     },
     {
-      "ticker": "LYB",
-      "score": 327798939.21354383,
+      "ticker": "NSC",
+      "score": 322860285.34981865,
       "rank": 319
     },
     {
-      "ticker": "NSC",
-      "score": 327357328.5785493,
+      "ticker": "HAS",
+      "score": 320283729.26116216,
       "rank": 320
     },
     {
-      "ticker": "HAS",
-      "score": 326418102.2784642,
+      "ticker": "KEY",
+      "score": 319731834.04094154,
       "rank": 321
     },
     {
       "ticker": "RF",
-      "score": 325723445.75605845,
+      "score": 318521500.6740388,
       "rank": 322
     },
     {
-      "ticker": "CNC",
-      "score": 324181157.6407478,
+      "ticker": "VYLR",
+      "score": 318448802.30872744,
       "rank": 323
     },
     {
-      "ticker": "APD",
-      "score": 323233705.1468622,
+      "ticker": "OKE",
+      "score": 315910469.3306696,
       "rank": 324
     },
     {
-      "ticker": "ILMN",
-      "score": 322994966.9118245,
+      "ticker": "PAYX",
+      "score": 315645923.69798934,
       "rank": 325
     },
     {
-      "ticker": "VYLR",
-      "score": 321865968.7321254,
+      "ticker": "SYY",
+      "score": 315356398.56153214,
       "rank": 326
     },
     {
-      "ticker": "OKE",
-      "score": 319186174.0179879,
+      "ticker": "APD",
+      "score": 314901265.90590703,
       "rank": 327
     },
     {
-      "ticker": "SYY",
-      "score": 318525905.78162783,
+      "ticker": "LHX",
+      "score": 313035525.2391997,
       "rank": 328
     },
     {
       "ticker": "WST",
-      "score": 318383601.56540644,
+      "score": 312112395.0355166,
       "rank": 329
     },
     {
-      "ticker": "PAYX",
-      "score": 315845422.98812866,
+      "ticker": "LYB",
+      "score": 311264789.86936295,
       "rank": 330
     },
     {
-      "ticker": "LHX",
-      "score": 311424924.9550956,
+      "ticker": "ILMN",
+      "score": 307858374.98851955,
       "rank": 331
     },
     {
       "ticker": "GDDY",
-      "score": 310540236.5807306,
+      "score": 307608190.8893767,
       "rank": 332
     },
     {
-      "ticker": "CRL",
-      "score": 308453839.33672225,
+      "ticker": "CPAY",
+      "score": 299869568.90229726,
       "rank": 333
     },
     {
-      "ticker": "EXE",
-      "score": 306529334.15803456,
+      "ticker": "LII",
+      "score": 299785580.3014846,
       "rank": 334
     },
     {
-      "ticker": "WSM",
-      "score": 306368603.1788417,
+      "ticker": "STT",
+      "score": 299423297.5185576,
       "rank": 335
     },
     {
-      "ticker": "ED",
-      "score": 306295318.77346945,
+      "ticker": "GEN",
+      "score": 299317445.9506716,
       "rank": 336
     },
     {
-      "ticker": "GEN",
-      "score": 304679326.90127236,
+      "ticker": "EXE",
+      "score": 298663794.7076343,
       "rank": 337
     },
     {
-      "ticker": "CPAY",
-      "score": 304593054.6258836,
+      "ticker": "WSM",
+      "score": 297864993.3659871,
       "rank": 338
     },
     {
-      "ticker": "LII",
-      "score": 302709968.7085833,
+      "ticker": "CRL",
+      "score": 296690195.7788377,
       "rank": 339
     },
     {
-      "ticker": "STT",
-      "score": 300808247.5184123,
+      "ticker": "CHRW",
+      "score": 293311322.13083905,
       "rank": 340
     },
     {
-      "ticker": "CHRW",
-      "score": 294919407.707505,
+      "ticker": "ED",
+      "score": 291253178.015718,
       "rank": 341
     },
     {
       "ticker": "DRI",
-      "score": 291695241.1228725,
+      "score": 287346215.0082543,
       "rank": 342
     },
     {
       "ticker": "CBRE",
-      "score": 291624234.9365961,
+      "score": 285243825.6127494,
       "rank": 343
     },
     {
-      "ticker": "NCLH",
-      "score": 286397413.40785253,
+      "ticker": "AFL",
+      "score": 284084373.18362284,
       "rank": 344
     },
     {
-      "ticker": "FERG",
-      "score": 286070532.875933,
+      "ticker": "BR",
+      "score": 282928674.26045734,
       "rank": 345
     },
     {
-      "ticker": "CFG",
-      "score": 284478191.5911357,
+      "ticker": "SWKS",
+      "score": 282655204.14733887,
       "rank": 346
     },
     {
-      "ticker": "PTC",
-      "score": 283580238.8137091,
+      "ticker": "NCLH",
+      "score": 281516196.61728084,
       "rank": 347
     },
     {
-      "ticker": "SWKS",
-      "score": 283521073.5151745,
+      "ticker": "CFG",
+      "score": 279440874.225235,
       "rank": 348
     },
     {
-      "ticker": "AFL",
-      "score": 283472240.9240359,
+      "ticker": "FERG",
+      "score": 276196096.8636649,
       "rank": 349
     },
     {
-      "ticker": "TYL",
-      "score": 280895893.5121082,
+      "ticker": "PTC",
+      "score": 275303085.8194987,
       "rank": 350
     },
     {
-      "ticker": "BR",
-      "score": 279521554.0121169,
+      "ticker": "TYL",
+      "score": 273980146.91002256,
       "rank": 351
     },
     {
-      "ticker": "STZ",
-      "score": 278945295.06545293,
+      "ticker": "OTIS",
+      "score": 272972246.16673785,
       "rank": 352
     },
     {
-      "ticker": "OTIS",
-      "score": 278771819.283767,
+      "ticker": "RL",
+      "score": 272494084.65372723,
       "rank": 353
     },
     {
-      "ticker": "RL",
-      "score": 277169972.91739327,
+      "ticker": "AIG",
+      "score": 271688128.05121285,
       "rank": 354
     },
     {
-      "ticker": "CNP",
-      "score": 276674845.41088283,
+      "ticker": "MTD",
+      "score": 271215482.51371837,
       "rank": 355
     },
     {
       "ticker": "WAB",
-      "score": 275466050.21565753,
+      "score": 271132693.2506743,
       "rank": 356
     },
     {
-      "ticker": "AMP",
-      "score": 273543290.1538667,
+      "ticker": "WEC",
+      "score": 270169582.3807853,
       "rank": 357
     },
     {
-      "ticker": "AIG",
-      "score": 273265898.6989339,
+      "ticker": "STZ",
+      "score": 270143891.47803897,
       "rank": 358
     },
     {
-      "ticker": "OMC",
-      "score": 272976950.76726276,
+      "ticker": "CNP",
+      "score": 269894236.8259612,
       "rank": 359
     },
     {
-      "ticker": "MTD",
-      "score": 272951248.089309,
+      "ticker": "AMP",
+      "score": 269799145.66127235,
       "rank": 360
     },
     {
-      "ticker": "WEC",
-      "score": 272294305.6233361,
+      "ticker": "AEE",
+      "score": 268422551.72936577,
       "rank": 361
     },
     {
-      "ticker": "CCI",
-      "score": 269223557.7523368,
+      "ticker": "OMC",
+      "score": 268229941.18488857,
       "rank": 362
     },
     {
-      "ticker": "IP",
-      "score": 268397480.27890524,
+      "ticker": "CCI",
+      "score": 266552942.39280337,
       "rank": 363
     },
     {
-      "ticker": "AEE",
-      "score": 266727288.3619036,
+      "ticker": "LVS",
+      "score": 262287235.56371418,
       "rank": 364
     },
     {
-      "ticker": "FIS",
-      "score": 265857188.0468641,
+      "ticker": "RMD",
+      "score": 261247399.8256865,
       "rank": 365
     },
     {
-      "ticker": "GEHC",
-      "score": 265330596.0011437,
+      "ticker": "ADM",
+      "score": 260872900.24403164,
       "rank": 366
     },
     {
-      "ticker": "DGX",
-      "score": 264961354.92858887,
+      "ticker": "GEHC",
+      "score": 260630486.1823309,
       "rank": 367
     },
     {
-      "ticker": "LVS",
-      "score": 263407369.92040363,
+      "ticker": "FIS",
+      "score": 260042313.5975974,
       "rank": 368
     },
     {
-      "ticker": "RMD",
-      "score": 262712998.74274844,
+      "ticker": "TKO",
+      "score": 259342572.17465356,
       "rank": 369
     },
     {
-      "ticker": "ADM",
-      "score": 260653937.04550606,
+      "ticker": "DGX",
+      "score": 258170540.05693707,
       "rank": 370
     },
     {
-      "ticker": "MKC",
-      "score": 258520052.97798884,
+      "ticker": "PHM",
+      "score": 258128990.01050678,
       "rank": 371
     },
     {
-      "ticker": "PHM",
-      "score": 257418672.1699306,
+      "ticker": "MKC",
+      "score": 257077884.19970557,
       "rank": 372
     },
     {
-      "ticker": "TKO",
-      "score": 256420270.31555176,
+      "ticker": "IP",
+      "score": 256108955.85356212,
       "rank": 373
     },
     {
-      "ticker": "VLTO",
-      "score": 255649284.75054786,
+      "ticker": "PSA",
+      "score": 253075542.83781505,
       "rank": 374
     },
     {
-      "ticker": "PSA",
-      "score": 255100802.19944546,
+      "ticker": "CHD",
+      "score": 249760094.58436513,
       "rank": 375
     },
     {
-      "ticker": "CHD",
-      "score": 255099592.88246518,
+      "ticker": "LH",
+      "score": 248283124.953933,
       "rank": 376
     },
     {
-      "ticker": "TSN",
-      "score": 254726980.34104848,
+      "ticker": "STLD",
+      "score": 248213268.16849482,
       "rank": 377
     },
     {
-      "ticker": "STLD",
-      "score": 251381209.93783134,
+      "ticker": "VLTO",
+      "score": 247034556.12702143,
       "rank": 378
     },
     {
-      "ticker": "LH",
-      "score": 248276829.62588355,
+      "ticker": "TSN",
+      "score": 245620910.4353042,
       "rank": 379
     },
     {
       "ticker": "DOW",
-      "score": 246999913.12065125,
+      "score": 244631745.29133752,
       "rank": 380
     },
     {
-      "ticker": "CMS",
-      "score": 243784893.9497085,
+      "ticker": "PEG",
+      "score": 242265330.0871713,
       "rank": 381
     },
     {
-      "ticker": "ARES",
-      "score": 243629415.2557373,
+      "ticker": "CDW",
+      "score": 237420077.2857666,
       "rank": 382
     },
     {
-      "ticker": "APA",
-      "score": 242863804.03658548,
+      "ticker": "CF",
+      "score": 236468307.0979527,
       "rank": 383
     },
     {
-      "ticker": "CDW",
-      "score": 242520234.2309861,
+      "ticker": "XYL",
+      "score": 236251649.92483228,
       "rank": 384
     },
     {
-      "ticker": "CF",
-      "score": 241979321.03990826,
+      "ticker": "APA",
+      "score": 236119829.64653742,
       "rank": 385
     },
     {
-      "ticker": "XYL",
-      "score": 241358912.89265952,
+      "ticker": "CMS",
+      "score": 235705348.3964466,
       "rank": 386
     },
     {
-      "ticker": "EXPD",
-      "score": 239344167.71421885,
+      "ticker": "ARES",
+      "score": 233953916.28853935,
       "rank": 387
     },
     {
-      "ticker": "EME",
-      "score": 238698689.23020136,
+      "ticker": "ACGL",
+      "score": 232590748.7307957,
       "rank": 388
     },
     {
-      "ticker": "PEG",
-      "score": 237518438.21552822,
+      "ticker": "EME",
+      "score": 231994122.71612257,
       "rank": 389
     },
     {
-      "ticker": "SYF",
-      "score": 236845170.3990028,
+      "ticker": "COO",
+      "score": 230577230.27242026,
       "rank": 390
     },
     {
-      "ticker": "ACGL",
-      "score": 235579905.58889478,
+      "ticker": "EXPD",
+      "score": 230391305.3437006,
       "rank": 391
     },
     {
       "ticker": "HIG",
-      "score": 235384893.7981015,
+      "score": 229203102.88874307,
       "rank": 392
     },
     {
       "ticker": "VICI",
-      "score": 234686166.9747943,
+      "score": 229161187.9749389,
       "rank": 393
     },
     {
-      "ticker": "NI",
-      "score": 231941438.11131433,
+      "ticker": "ATO",
+      "score": 227038004.9075172,
       "rank": 394
     },
     {
-      "ticker": "ATO",
-      "score": 231204380.32560802,
+      "ticker": "WTW",
+      "score": 226800405.5334182,
       "rank": 395
     },
     {
-      "ticker": "COO",
-      "score": 229387385.89724585,
+      "ticker": "SYF",
+      "score": 226627903.5837809,
       "rank": 396
     },
     {
-      "ticker": "WTW",
-      "score": 229346731.25900996,
+      "ticker": "WY",
+      "score": 225280446.01789203,
       "rank": 397
     },
     {
-      "ticker": "CLX",
-      "score": 227773049.0075611,
+      "ticker": "GRMN",
+      "score": 224860315.23146856,
       "rank": 398
     },
     {
-      "ticker": "NVR",
-      "score": 227712653.93647695,
+      "ticker": "NI",
+      "score": 224566813.23135012,
       "rank": 399
     },
     {
-      "ticker": "WY",
-      "score": 227332074.281747,
+      "ticker": "NVR",
+      "score": 222748650.41387647,
       "rank": 400
     },
     {
-      "ticker": "GRMN",
-      "score": 226152039.6450951,
+      "ticker": "LUV",
+      "score": 221712610.02567837,
       "rank": 401
     },
     {
-      "ticker": "LUV",
-      "score": 225052322.99009052,
+      "ticker": "DPZ",
+      "score": 220116012.37778437,
       "rank": 402
     },
     {
-      "ticker": "ZBH",
-      "score": 224425325.0783648,
+      "ticker": "CLX",
+      "score": 220026962.9708063,
       "rank": 403
     },
     {
-      "ticker": "DPZ",
-      "score": 222436340.11680967,
+      "ticker": "MTB",
+      "score": 218625728.3440726,
       "rank": 404
     },
     {
-      "ticker": "MTB",
-      "score": 221137646.1967105,
+      "ticker": "ZBH",
+      "score": 216586081.91085088,
       "rank": 405
     },
     {
-      "ticker": "HUBB",
-      "score": 220473335.76379687,
+      "ticker": "EIX",
+      "score": 216313923.77517337,
       "rank": 406
     },
     {
-      "ticker": "PRU",
-      "score": 219630085.51817393,
+      "ticker": "ES",
+      "score": 213964080.21051317,
       "rank": 407
     },
     {
-      "ticker": "EIX",
-      "score": 219275531.6402072,
+      "ticker": "EFX",
+      "score": 213875369.6306501,
       "rank": 408
     },
     {
-      "ticker": "ES",
-      "score": 217817705.70053828,
+      "ticker": "FE",
+      "score": 213518365.7060169,
       "rank": 409
     },
     {
-      "ticker": "Q",
-      "score": 217396950.44940767,
+      "ticker": "PRU",
+      "score": 212946181.00451514,
       "rank": 410
     },
     {
-      "ticker": "EFX",
-      "score": 217395829.4643584,
+      "ticker": "JBHT",
+      "score": 212214840.26896158,
       "rank": 411
     },
     {
-      "ticker": "FE",
-      "score": 215685216.65395102,
+      "ticker": "HUBB",
+      "score": 211412022.5462007,
       "rank": 412
     },
     {
-      "ticker": "SJM",
-      "score": 211840380.88618687,
+      "ticker": "Q",
+      "score": 206009238.26221284,
       "rank": 413
     },
     {
-      "ticker": "DD",
-      "score": 211456656.02882022,
+      "ticker": "DOV",
+      "score": 205598315.77511743,
       "rank": 414
     },
     {
-      "ticker": "JBHT",
-      "score": 210952567.41274878,
+      "ticker": "INCY",
+      "score": 205193581.69148764,
       "rank": 415
     },
     {
-      "ticker": "GPN",
-      "score": 210100151.16228375,
+      "ticker": "DD",
+      "score": 204700268.62778437,
       "rank": 416
     },
     {
-      "ticker": "INCY",
-      "score": 209042218.48631358,
+      "ticker": "IRM",
+      "score": 204373269.58007812,
       "rank": 417
     },
     {
-      "ticker": "DOV",
-      "score": 208820450.3634498,
+      "ticker": "TXT",
+      "score": 203788869.2427499,
       "rank": 418
     },
     {
-      "ticker": "TXT",
-      "score": 204924353.18374634,
+      "ticker": "MAS",
+      "score": 203377840.272195,
       "rank": 419
     },
     {
-      "ticker": "SWK",
-      "score": 204783142.71636236,
+      "ticker": "SJM",
+      "score": 201090675.23364112,
       "rank": 420
     },
     {
       "ticker": "PODD",
-      "score": 203602104.389227,
+      "score": 201012799.01108515,
       "rank": 421
     },
     {
-      "ticker": "IRM",
-      "score": 202865677.49684653,
+      "ticker": "GPN",
+      "score": 200794415.31927925,
       "rank": 422
     },
     {
-      "ticker": "MAS",
-      "score": 202639035.8321417,
+      "ticker": "PPG",
+      "score": 199268509.18368384,
       "rank": 423
     },
     {
-      "ticker": "TPL",
-      "score": 202504331.68458486,
+      "ticker": "SWK",
+      "score": 198829160.8085269,
       "rank": 424
     },
     {
       "ticker": "RJF",
-      "score": 202229960.31537738,
+      "score": 198795283.41950917,
       "rank": 425
     },
     {
-      "ticker": "TROW",
-      "score": 201312193.9666748,
+      "ticker": "REG",
+      "score": 197115243.3653332,
       "rank": 426
     },
     {
-      "ticker": "REG",
-      "score": 200532437.64873686,
+      "ticker": "EVRG",
+      "score": 196533478.9421808,
       "rank": 427
     },
     {
-      "ticker": "GNRC",
-      "score": 199396328.56786817,
+      "ticker": "PNW",
+      "score": 195932078.57033867,
       "rank": 428
     },
     {
-      "ticker": "PPG",
-      "score": 198265622.4137079,
+      "ticker": "TROW",
+      "score": 195196934.95890298,
       "rank": 429
     },
     {
-      "ticker": "EVRG",
-      "score": 196298535.78836352,
+      "ticker": "EXR",
+      "score": 195183095.54239908,
       "rank": 430
     },
     {
-      "ticker": "EXR",
-      "score": 195835171.85785204,
+      "ticker": "PKG",
+      "score": 194390513.56862387,
       "rank": 431
     },
     {
-      "ticker": "PKG",
-      "score": 193843297.3572504,
+      "ticker": "GNRC",
+      "score": 192362174.44014776,
       "rank": 432
     },
     {
       "ticker": "HST",
-      "score": 191099135.5757577,
+      "score": 190904870.670582,
       "rank": 433
     },
     {
-      "ticker": "SW",
-      "score": 190704541.5653047,
+      "ticker": "TPL",
+      "score": 186301425.6729126,
       "rank": 434
     },
     {
-      "ticker": "INVH",
-      "score": 189540441.88596636,
+      "ticker": "JKHY",
+      "score": 185552245.76793852,
       "rank": 435
     },
     {
       "ticker": "ALB",
-      "score": 187946226.66578746,
+      "score": 185417427.864765,
       "rank": 436
     },
     {
-      "ticker": "PNW",
-      "score": 187863526.81132725,
+      "ticker": "EG",
+      "score": 185220122.5241525,
       "rank": 437
     },
     {
       "ticker": "VTRS",
-      "score": 187338710.81519353,
+      "score": 184903072.13573456,
       "rank": 438
     },
     {
-      "ticker": "EG",
-      "score": 187154126.11999512,
+      "ticker": "KIM",
+      "score": 184119565.82439968,
       "rank": 439
     },
     {
-      "ticker": "PFG",
-      "score": 185642124.60977465,
+      "ticker": "INVH",
+      "score": 183690736.323729,
       "rank": 440
     },
     {
-      "ticker": "KIM",
-      "score": 184839506.39885494,
+      "ticker": "PFG",
+      "score": 182891768.07705107,
       "rank": 441
     },
     {
-      "ticker": "LNT",
-      "score": 184169196.50530133,
+      "ticker": "SW",
+      "score": 182204336.0522134,
       "rank": 442
     },
     {
-      "ticker": "MAA",
-      "score": 184060663.22188604,
+      "ticker": "ROL",
+      "score": 182139185.7324691,
       "rank": 443
     },
     {
-      "ticker": "JKHY",
-      "score": 183973605.4674421,
+      "ticker": "TDY",
+      "score": 181627965.37591845,
       "rank": 444
     },
     {
-      "ticker": "TDY",
-      "score": 183966424.56316265,
+      "ticker": "MAA",
+      "score": 181603246.9426473,
       "rank": 445
     },
     {
-      "ticker": "ROL",
-      "score": 183457951.6239348,
+      "ticker": "LNT",
+      "score": 180030011.63653418,
       "rank": 446
     },
     {
-      "ticker": "STE",
-      "score": 180056363.48201206,
+      "ticker": "LDOS",
+      "score": 178556086.50730678,
       "rank": 447
     },
     {
-      "ticker": "LDOS",
-      "score": 180004827.49662852,
+      "ticker": "STE",
+      "score": 177282842.94833228,
       "rank": 448
     },
     {
       "ticker": "NTRS",
-      "score": 175787688.5802496,
+      "score": 174176210.35795665,
       "rank": 449
     },
     {
-      "ticker": "BRO",
-      "score": 174564614.4676935,
+      "ticker": "DTE",
+      "score": 173862332.7251616,
       "rank": 450
     },
     {
-      "ticker": "DTE",
-      "score": 172191038.6328561,
+      "ticker": "BRO",
+      "score": 173665126.64358956,
       "rank": 451
     },
     {
-      "ticker": "FTV",
-      "score": 172019285.00208172,
+      "ticker": "SBAC",
+      "score": 169590422.01872325,
       "rank": 452
     },
     {
-      "ticker": "SBAC",
-      "score": 171621797.88680303,
+      "ticker": "GPC",
+      "score": 168407037.31805712,
       "rank": 453
     },
     {
-      "ticker": "IFF",
-      "score": 170988215.98332724,
+      "ticker": "SKYD",
+      "score": 167119974.02771768,
       "rank": 454
     },
     {
-      "ticker": "GPC",
-      "score": 170077993.63490513,
+      "ticker": "FDS",
+      "score": 166448089.6945045,
       "rank": 455
     },
     {
-      "ticker": "TRMB",
-      "score": 167322586.81834993,
+      "ticker": "FTV",
+      "score": 166388886.56483606,
       "rank": 456
     },
     {
-      "ticker": "FDS",
-      "score": 166878726.3185047,
+      "ticker": "IEX",
+      "score": 164855827.74861655,
       "rank": 457
     },
     {
-      "ticker": "IEX",
-      "score": 166090117.5829206,
+      "ticker": "IFF",
+      "score": 164125176.7566499,
       "rank": 458
     },
     {
-      "ticker": "AMCR",
-      "score": 165104147.7050418,
+      "ticker": "TRMB",
+      "score": 162419673.72983298,
       "rank": 459
     },
     {
-      "ticker": "SKYD",
-      "score": 164592196.46601224,
+      "ticker": "CSGP",
+      "score": 161725743.3977127,
       "rank": 460
     },
     {
-      "ticker": "CSGP",
-      "score": 162686151.83545977,
+      "ticker": "AMCR",
+      "score": 161189357.45884123,
       "rank": 461
     },
     {
       "ticker": "HRL",
-      "score": 158709520.42326245,
+      "score": 157749810.63199726,
       "rank": 462
     },
     {
       "ticker": "IT",
-      "score": 158624494.266619,
+      "score": 156282641.00247338,
       "rank": 463
     },
     {
       "ticker": "ALLE",
-      "score": 158194131.7714873,
+      "score": 155911543.34418887,
       "rank": 464
     },
     {
       "ticker": "RVTY",
-      "score": 157206024.56178212,
+      "score": 153966141.3441976,
       "rank": 465
     },
     {
-      "ticker": "IVZ",
-      "score": 155207549.65299878,
+      "ticker": "ESS",
+      "score": 152635347.6716541,
       "rank": 466
     },
     {
-      "ticker": "FDXF",
-      "score": 154625765.34928823,
+      "ticker": "IVZ",
+      "score": 151557703.608967,
       "rank": 467
     },
     {
-      "ticker": "ESS",
-      "score": 153949859.54982212,
+      "ticker": "WRB",
+      "score": 149950438.0328587,
       "rank": 468
     },
     {
-      "ticker": "WRB",
-      "score": 150762554.5944214,
+      "ticker": "FDXF",
+      "score": 149085312.41967338,
       "rank": 469
     },
     {
       "ticker": "APTV",
-      "score": 149543667.67067683,
+      "score": 144530277.68016997,
       "rank": 470
     },
     {
-      "ticker": "SNA",
-      "score": 146226676.07203892,
+      "ticker": "UDR",
+      "score": 143737628.6668505,
       "rank": 471
     },
     {
-      "ticker": "UDR",
-      "score": 144668191.28419787,
+      "ticker": "SNA",
+      "score": 142989037.61756533,
       "rank": 472
     },
     {
-      "ticker": "BG",
-      "score": 142172534.33928716,
+      "ticker": "BAX",
+      "score": 141661573.59298524,
       "rank": 473
     },
     {
-      "ticker": "J",
-      "score": 140378258.18554106,
+      "ticker": "BG",
+      "score": 140261283.76933506,
       "rank": 474
     },
     {
-      "ticker": "BAX",
-      "score": 139976033.86294955,
+      "ticker": "L",
+      "score": 138230236.962382,
       "rank": 475
     },
     {
-      "ticker": "PNR",
-      "score": 139233338.28146797,
+      "ticker": "NDSN",
+      "score": 135294786.40659878,
       "rank": 476
     },
     {
-      "ticker": "L",
-      "score": 139079035.01804897,
+      "ticker": "J",
+      "score": 135094718.56798443,
       "rank": 477
     },
     {
       "ticker": "DOC",
-      "score": 138378578.3648173,
+      "score": 134916217.72184825,
       "rank": 478
     },
     {
-      "ticker": "ZBRA",
-      "score": 134971020.07097515,
+      "ticker": "PNR",
+      "score": 133733846.38446626,
       "rank": 479
     },
     {
       "ticker": "WYNN",
-      "score": 134893925.24588448,
+      "score": 133680502.50440325,
       "rank": 480
     },
     {
-      "ticker": "NDSN",
-      "score": 134046854.00216238,
+      "ticker": "CPT",
+      "score": 132165759.6238999,
       "rank": 481
     },
     {
-      "ticker": "CPT",
-      "score": 132869893.21841285,
+      "ticker": "ZBRA",
+      "score": 131156585.21263486,
       "rank": 482
     },
     {
       "ticker": "BALL",
-      "score": 132210421.87252954,
+      "score": 130072496.02172488,
       "rank": 483
     },
     {
-      "ticker": "HSIC",
-      "score": 130159306.62118821,
+      "ticker": "UHS",
+      "score": 127582907.81431653,
       "rank": 484
     },
     {
-      "ticker": "MGM",
-      "score": 127701320.23061116,
+      "ticker": "AIZ",
+      "score": 124692842.26582845,
       "rank": 485
     },
     {
-      "ticker": "AIZ",
-      "score": 126539594.18843587,
+      "ticker": "MGM",
+      "score": 124619212.00866699,
       "rank": 486
     },
     {
-      "ticker": "UHS",
-      "score": 125470613.14878918,
+      "ticker": "HSIC",
+      "score": 124590238.92993018,
       "rank": 487
     },
     {
       "ticker": "ALGN",
-      "score": 122854689.77116176,
+      "score": 117892388.89007568,
       "rank": 488
     },
     {
-      "ticker": "BEN",
-      "score": 114350697.52506074,
+      "ticker": "HII",
+      "score": 113469417.11454846,
       "rank": 489
     },
     {
-      "ticker": "HII",
-      "score": 114310432.1105957,
+      "ticker": "BEN",
+      "score": 111597746.0313252,
       "rank": 490
     },
     {
       "ticker": "GL",
-      "score": 106376591.70263381,
+      "score": 105421591.84468587,
       "rank": 491
     },
     {
-      "ticker": "DVA",
-      "score": 103084088.382176,
+      "ticker": "CINF",
+      "score": 99049038.2972354,
       "rank": 492
     },
     {
-      "ticker": "CINF",
-      "score": 102156347.92306082,
+      "ticker": "DVA",
+      "score": 96446595.53411575,
       "rank": 493
     },
     {
-      "ticker": "AVY",
-      "score": 98244368.39483352,
+      "ticker": "SOLV",
+      "score": 94771520.04630679,
       "rank": 494
     },
     {
-      "ticker": "SOLV",
-      "score": 94956171.8863351,
+      "ticker": "AVY",
+      "score": 94768915.11201404,
       "rank": 495
     },
     {
       "ticker": "NWSA",
-      "score": 92782473.10342334,
+      "score": 90864608.83431208,
       "rank": 496
     },
     {
       "ticker": "AOS",
-      "score": 90606734.7680773,
+      "score": 89324606.07474191,
       "rank": 497
     },
     {
       "ticker": "FRT",
-      "score": 89727866.64294288,
+      "score": 88446924.02234758,
       "rank": 498
     },
     {
       "ticker": "BXP",
-      "score": 79289718.42001052,
+      "score": 78523704.92070515,
       "rank": 499
     },
     {
-      "ticker": "BF.B",
-      "score": 78571418.26437087,
+      "ticker": "FOX",
+      "score": 76709617.63431004,
       "rank": 500
     },
     {
-      "ticker": "FOX",
-      "score": 77328736.97678702,
+      "ticker": "BF.B",
+      "score": 76199809.3012946,
       "rank": 501
     },
     {
       "ticker": "ERIE",
-      "score": 40345970.60496012,
+      "score": 39658308.55487642,
       "rank": 502
     },
     {
       "ticker": "NWS",
-      "score": 34838237.97877175,
+      "score": 35007546.43406641,
       "rank": 503
     }
   ],
